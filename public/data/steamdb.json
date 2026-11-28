@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-11-28T13:14:21.532664+00:00",
+  "generatedAt": "2026-11-28T20:57:31.213606+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Guaranteed X-Mas tree rewards",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852993011",
-      "latestPatchPublishedAt": "2026-11-28T12:59:30+00:00",
+      "latestPatchTitle": "Frost Knows No Mercy",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852993136",
+      "latestPatchPublishedAt": "2026-11-28T14:00:42+00:00",
       "status": "ok"
     },
     {
