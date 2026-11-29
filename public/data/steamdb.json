@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-11-29T09:41:25.234603+00:00",
+  "generatedAt": "2026-11-29T18:19:23.934922+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev log: Solo queues, Duos, and that shield",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989589",
-      "latestPatchPublishedAt": "2026-11-27T13:14:05+00:00",
+      "latestPatchTitle": "Главные изменения 8 сезона Arena Breakout: Infinite: дуо-режим, новые карты и доработки подбора напарников",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852995414",
+      "latestPatchPublishedAt": "2026-11-29T11:52:11+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev log: Solo queues, Duos, and that shield",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989589",
-      "latestPatchPublishedAt": "2026-11-27T13:14:05+00:00",
+      "latestPatchTitle": "Главные изменения 8 сезона Arena Breakout: Infinite: дуо-режим, новые карты и доработки подбора напарников",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852995414",
+      "latestPatchPublishedAt": "2026-11-29T11:52:11+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Frost Knows No Mercy",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852993136",
-      "latestPatchPublishedAt": "2026-11-28T14:00:42+00:00",
+      "latestPatchTitle": "New armor, new possibilities!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996149",
+      "latestPatchPublishedAt": "2026-11-29T17:02:15+00:00",
       "status": "ok"
     },
     {
