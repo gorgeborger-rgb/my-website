@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-11-30T08:50:48.150195+00:00",
+  "generatedAt": "2026-11-30T21:50:51.779107+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "Для ARC Raiders вышло обновление 2.7.0 с праздничным событием Flickering Flames",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852984234",
-      "latestPatchPublishedAt": "2026-11-26T06:23:34+00:00",
+      "latestPatchTitle": "Разработчики ARC Raiders нашли компромисс между PvP и PvE - новое состояние карт появится 8 декабря",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852999705",
+      "latestPatchPublishedAt": "2026-11-30T16:46:55+00:00",
       "status": "ok"
     },
     {
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.0.70",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989025",
-      "latestPatchPublishedAt": "2026-11-27T10:27:23+00:00",
+      "latestPatchTitle": "How The Multiverse Sounds: An Interview With Alex Pavlov",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852999533",
+      "latestPatchPublishedAt": "2026-11-30T16:01:52+00:00",
       "status": "ok"
     },
     {
@@ -133,11 +133,11 @@
     },
     {
       "game": "Chess",
-      "appId": 5482350,
-      "steamDbUrl": "https://steamdb.info/app/5482350/",
-      "latestPatchTitle": "Patch Notes: Set guest strength yourself, three new match tracks",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110437716",
-      "latestPatchPublishedAt": "2026-11-22T05:53:25+00:00",
+      "appId": 4163030,
+      "steamDbUrl": "https://steamdb.info/app/4163030/",
+      "latestPatchTitle": "meow meoow NEW DLC - SAMURAI CATS!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706695379",
+      "latestPatchPublishedAt": "2026-10-20T13:54:29+00:00",
       "status": "ok"
     },
     {
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "В Delta Force добавили Нейкед Снейка из Metal Gear Solid Delta: Snake Eater",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852989397",
-      "latestPatchPublishedAt": "2026-11-27T11:52:12+00:00",
+      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998192",
+      "latestPatchPublishedAt": "2026-11-30T09:03:54+00:00",
       "status": "ok"
     },
     {
@@ -288,9 +288,9 @@
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Marvel Rivals Version 20261126 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852984843",
-      "latestPatchPublishedAt": "2026-11-26T10:14:05+00:00",
+      "latestPatchTitle": "Фанаты Marvel Rivals нашли ошибку на официальном арте в честь 2-й годовщины и обвинили разработчиков в использовании ИИ",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852998437",
+      "latestPatchPublishedAt": "2026-11-30T10:34:24+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "New armor, new possibilities!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852996149",
-      "latestPatchPublishedAt": "2026-11-29T17:02:15+00:00",
+      "latestPatchTitle": "tulpa! season results",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998846",
+      "latestPatchPublishedAt": "2026-11-30T12:59:27+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Screenshot Competition – Art in Motion!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992308",
-      "latestPatchPublishedAt": "2026-11-28T05:30:02+00:00",
+      "latestPatchTitle": "Get the T-34-85 (TPO-50) in the Dragon Tank Event!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998685",
+      "latestPatchPublishedAt": "2026-11-30T12:05:16+00:00",
       "status": "ok"
     }
   ]
