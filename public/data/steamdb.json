@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-11-30T00:28:03.333260+00:00",
+  "generatedAt": "2026-11-30T08:50:48.150195+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026: Grand Finals Tickets on Sale!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852986232",
-      "latestPatchPublishedAt": "2026-11-26T16:32:34+00:00",
+      "latestPatchTitle": "PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852997995",
+      "latestPatchPublishedAt": "2026-11-30T07:50:36+00:00",
       "status": "ok"
     },
     {
