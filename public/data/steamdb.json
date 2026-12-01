@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-11-30T21:50:51.779107+00:00",
+  "generatedAt": "2026-12-01T10:18:20.478351+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "Разработчики ARC Raiders нашли компромисс между PvP и PvE - новое состояние карт появится 8 декабря",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852999705",
-      "latestPatchPublishedAt": "2026-11-30T16:46:55+00:00",
+      "latestPatchTitle": "Store Update 2.8.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002752",
+      "latestPatchPublishedAt": "2026-12-01T10:02:27+00:00",
       "status": "ok"
     },
     {
@@ -45,9 +45,9 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Black Friday Sale: 25% off Gold!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852988977",
-      "latestPatchPublishedAt": "2026-11-27T10:09:26+00:00",
+      "latestPatchTitle": "Join the Advent Challenge This Month!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853001164",
+      "latestPatchPublishedAt": "2026-12-01T00:01:42+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: Battlegrounds получит аналог режима с бомбой из Counter-Strike 2",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852997995",
-      "latestPatchPublishedAt": "2026-11-30T07:50:36+00:00",
+      "latestPatchTitle": "Map Service Report - Update 44.2",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002006",
+      "latestPatchPublishedAt": "2026-12-01T06:00:03+00:00",
       "status": "ok"
     },
     {
