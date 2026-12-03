@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-02T08:03:52.686510+00:00",
+  "generatedAt": "2026-12-03T10:07:46.182090+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -126,9 +126,9 @@
       "game": "Call of Duty",
       "appId": 1938090,
       "steamDbUrl": "https://steamdb.info/app/1938090/",
-      "latestPatchTitle": "Call of Duty: Modern Warfare 4 and Warzone - Season 1 Reloaded",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004534",
-      "latestPatchPublishedAt": "2026-12-01T18:04:28+00:00",
+      "latestPatchTitle": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569924",
+      "latestPatchPublishedAt": "2026-12-02T19:12:42+00:00",
       "status": "ok"
     },
     {
@@ -153,9 +153,9 @@
       "game": "Counter-Strike 2",
       "appId": 730,
       "steamDbUrl": "https://steamdb.info/app/730/",
-      "latestPatchTitle": "Counter-Strike 2 Update",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110444052",
-      "latestPatchPublishedAt": "2026-11-23T23:02:07+00:00",
+      "latestPatchTitle": "Гейб Ньюэлл хотел продать настоящий нож из Counter-Strike, но разработчики Valve убедили его отказаться от этой идеи",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567571742",
+      "latestPatchPublishedAt": "2026-12-03T06:49:21+00:00",
       "status": "ok"
     },
     {
@@ -171,18 +171,18 @@
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "DayZ Merch | Black Friday FINAL Sale",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852988782",
-      "latestPatchPublishedAt": "2026-11-27T09:08:31+00:00",
+      "latestPatchTitle": "Bohemia Interactive закрывает официальный форум DayZ после 13 лет работы",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567568539",
+      "latestPatchPublishedAt": "2026-12-02T13:08:19+00:00",
       "status": "ok"
     },
     {
       "game": "Dead by Daylight",
       "appId": 381210,
       "steamDbUrl": "https://steamdb.info/app/381210/",
-      "latestPatchTitle": "10.3.1 | Bugfix Patch",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004040",
-      "latestPatchPublishedAt": "2026-12-01T16:03:30+00:00",
+      "latestPatchTitle": "Dead by Daylight переделала образ 2B из NieR: Automata после критики игроков - обновлённый костюм стал ближе к оригиналу",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572082",
+      "latestPatchPublishedAt": "2026-12-03T08:41:35+00:00",
       "status": "ok"
     },
     {
@@ -198,26 +198,26 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852998192",
-      "latestPatchPublishedAt": "2026-11-30T09:03:54+00:00",
+      "latestPatchTitle": "Vlinder Legendary draw is live—Happy Hour continues in Operations!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568205",
+      "latestPatchPublishedAt": "2026-12-02T12:00:36+00:00",
       "status": "ok"
     },
     {
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Для Dune: Awakening вышло бесплатное дополнение Blood and Ice",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853003582",
-      "latestPatchPublishedAt": "2026-12-01T13:51:27+00:00",
+      "latestPatchTitle": "Создатели Spec Ops: The Line начали процедуру банкротства",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851095567570216",
+      "latestPatchPublishedAt": "2026-12-02T17:51:19+00:00",
       "status": "ok"
     },
     {
       "game": "EFT",
-      "appId": 1145030,
-      "steamDbUrl": "https://steamdb.info/app/1145030/",
+      "appId": 1144300,
+      "steamDbUrl": "https://steamdb.info/app/1144300/",
       "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612045",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
       "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
       "status": "ok"
     },
@@ -243,18 +243,18 @@
       "game": "FragPunk",
       "appId": 2943650,
       "steamDbUrl": "https://steamdb.info/app/2943650/",
-      "latestPatchTitle": "FragPunk November 26th Update Announcement",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852984869",
-      "latestPatchPublishedAt": "2026-11-26T10:21:06+00:00",
+      "latestPatchTitle": "FragPunk December 3rd Update Announcement",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568982",
+      "latestPatchPublishedAt": "2026-12-02T15:30:33+00:00",
       "status": "ok"
     },
     {
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Security Report: Ban Statistics (November 5 - November 27, 2026)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852990056",
-      "latestPatchPublishedAt": "2026-11-27T15:20:55+00:00",
+      "latestPatchTitle": "Winter Twitch Drops Are Coming",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569350",
+      "latestPatchPublishedAt": "2026-12-02T17:01:21+00:00",
       "status": "ok"
     },
     {
@@ -270,36 +270,36 @@
       "game": "Hunt: Showdown",
       "appId": 594650,
       "steamDbUrl": "https://steamdb.info/app/594650/",
-      "latestPatchTitle": "В Hunt: Showdown 1896 начнётся событие Carrion's Call - из прошлого вернётся враг, жаждущий мести",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004775",
-      "latestPatchPublishedAt": "2026-12-01T18:52:33+00:00",
+      "latestPatchTitle": "Dev Stream Live Now",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569342",
+      "latestPatchPublishedAt": "2026-12-02T17:00:52+00:00",
       "status": "ok"
     },
     {
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "В Marathon появится новый Бегун Bishop с огромным клинком, а арсенал пополнят огнемёт и метательные ножи",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567567280",
-      "latestPatchPublishedAt": "2026-12-02T07:19:56+00:00",
+      "latestPatchTitle": "The Future of Extraction Mode",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569100",
+      "latestPatchPublishedAt": "2026-12-02T16:00:52+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Фанаты Marvel Rivals нашли ошибку на официальном арте в честь 2-й годовщины и обвинили разработчиков в использовании ИИ",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852998437",
-      "latestPatchPublishedAt": "2026-11-30T10:34:24+00:00",
+      "latestPatchTitle": "Marvel Rivals Version 20261203 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572007",
+      "latestPatchPublishedAt": "2026-12-03T08:22:58+00:00",
       "status": "ok"
     },
     {
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List Decmber 1st",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002899",
-      "latestPatchPublishedAt": "2026-12-01T10:48:54+00:00",
+      "latestPatchTitle": "NARAKA： BLADEPOINT Update – December 3rd, 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568970",
+      "latestPatchPublishedAt": "2026-12-02T15:26:35+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/23~11/29)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567567218",
-      "latestPatchPublishedAt": "2026-12-02T07:00:22+00:00",
+      "latestPatchTitle": "PGC 2026: Survival Stage Day 2 is LIVE!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
+      "latestPatchPublishedAt": "2026-12-02T21:59:08+00:00",
       "status": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "Operation Vital Signal Is Live",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004016",
-      "latestPatchPublishedAt": "2026-12-01T16:00:33+00:00",
+      "latestPatchTitle": "[REPLAY] Check out Doc's new Healing Gadget in Operation Vital Signal",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572088",
+      "latestPatchPublishedAt": "2026-12-03T08:52:58+00:00",
       "status": "ok"
     },
     {
@@ -360,9 +360,9 @@
       "game": "SCUM",
       "appId": 513710,
       "steamDbUrl": "https://steamdb.info/app/513710/",
-      "latestPatchTitle": "Hotfix - 1.3.6.3.180352",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110441452",
-      "latestPatchPublishedAt": "2026-11-23T12:05:53+00:00",
+      "latestPatchTitle": "SCUM - Christmas Update | 1.3.6.4.182282",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568875",
+      "latestPatchPublishedAt": "2026-12-02T15:03:23+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Server Maintenance",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003996",
-      "latestPatchPublishedAt": "2026-12-01T15:56:29+00:00",
+      "latestPatchTitle": "X-Mas Tree key changes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572097",
+      "latestPatchPublishedAt": "2026-12-03T08:59:37+00:00",
       "status": "ok"
     },
     {
@@ -405,9 +405,9 @@
       "game": "The Finals",
       "appId": 2073850,
       "steamDbUrl": "https://steamdb.info/app/2073850/",
-      "latestPatchTitle": "Update 12.5.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852984799",
-      "latestPatchPublishedAt": "2026-11-26T09:59:52+00:00",
+      "latestPatchTitle": "Update 12.6.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572273",
+      "latestPatchPublishedAt": "2026-12-03T09:59:19+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Work-In-Progress: Leopard A3A1",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003822",
-      "latestPatchPublishedAt": "2026-12-01T15:05:30+00:00",
+      "latestPatchTitle": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568690",
+      "latestPatchPublishedAt": "2026-12-02T14:16:12+00:00",
       "status": "ok"
     }
   ]
