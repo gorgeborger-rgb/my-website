@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-04T07:07:27.424676+00:00",
+  "generatedAt": "2026-12-04T15:51:52.172891+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -45,9 +45,9 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "The Advent Calendar Brings 25 Days of Free Loot!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002870",
-      "latestPatchPublishedAt": "2026-12-01T10:32:01+00:00",
+      "latestPatchTitle": "Get 25% Off Gold and Learning Points",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577343",
+      "latestPatchPublishedAt": "2026-12-04T10:27:39+00:00",
       "status": "ok"
     },
     {
@@ -63,27 +63,27 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Главные изменения 8 сезона Arena Breakout: Infinite: дуо-режим, новые карты и доработки подбора напарников",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852995414",
-      "latestPatchPublishedAt": "2026-11-29T11:52:11+00:00",
+      "latestPatchTitle": "Dev Log: The Test Server Is live!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577514",
+      "latestPatchPublishedAt": "2026-12-04T11:06:27+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Главные изменения 8 сезона Arena Breakout: Infinite: дуо-режим, новые карты и доработки подбора напарников",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852995414",
-      "latestPatchPublishedAt": "2026-11-29T11:52:11+00:00",
+      "latestPatchTitle": "Dev Log: The Test Server Is live!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577514",
+      "latestPatchPublishedAt": "2026-12-04T11:06:27+00:00",
       "status": "ok"
     },
     {
       "game": "Arma 3",
       "appId": 107410,
       "steamDbUrl": "https://steamdb.info/app/107410/",
-      "latestPatchTitle": "Black Friday Sale",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989962",
-      "latestPatchPublishedAt": "2026-11-27T15:00:31+00:00",
+      "latestPatchTitle": "Community Radar #63",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578572",
+      "latestPatchPublishedAt": "2026-12-04T15:15:11+00:00",
       "status": "ok"
     },
     {
@@ -162,9 +162,9 @@
       "game": "Dark and Darker",
       "appId": 2016590,
       "steamDbUrl": "https://steamdb.info/app/2016590/",
-      "latestPatchTitle": "Early Access Hotfix #133",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110427709",
-      "latestPatchPublishedAt": "2026-11-19T09:40:22+00:00",
+      "latestPatchTitle": "Early Access Hotfix #134",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567576782",
+      "latestPatchPublishedAt": "2026-12-04T07:42:36+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Gray Zone Warfare's most realistic update yet makes every shot count: \"No more bullet sponges\"",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567574718",
-      "latestPatchPublishedAt": "2026-12-03T17:40:07+00:00",
+      "latestPatchTitle": "Hotfix 0.5.2.1 Now Live - Changelog",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578340",
+      "latestPatchPublishedAt": "2026-12-04T14:25:05+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
-      "latestPatchPublishedAt": "2026-12-04T06:40:05+00:00",
+      "latestPatchTitle": "Palworld Side by Side update launches December 15",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
+      "latestPatchPublishedAt": "2026-12-04T08:19:08+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Changes on OTS",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574616",
-      "latestPatchPublishedAt": "2026-12-03T18:57:41+00:00",
+      "latestPatchTitle": "[09.12]",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577988",
+      "latestPatchPublishedAt": "2026-12-04T13:02:38+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "War Thunder получила трейлер крупного обновления Spectre 35",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575417",
-      "latestPatchPublishedAt": "2026-12-03T22:22:18+00:00",
+      "latestPatchTitle": "F-35A: Fifth Generation",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578295",
+      "latestPatchPublishedAt": "2026-12-04T14:15:14+00:00",
       "status": "ok"
     }
   ]
