@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-04T15:51:52.172891+00:00",
+  "generatedAt": "2026-12-04T22:55:52.200057+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Marathon Symbiosis Update Preview ",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573680",
-      "latestPatchPublishedAt": "2026-12-03T16:00:05+00:00",
+      "latestPatchTitle": "Трейлер Marathon с новыми режимом Expeditions и испытаниями",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567579826",
+      "latestPatchPublishedAt": "2026-12-04T19:51:55+00:00",
       "status": "ok"
     },
     {
@@ -351,9 +351,9 @@
       "game": "Rust",
       "appId": 252490,
       "steamDbUrl": "https://steamdb.info/app/252490/",
-      "latestPatchTitle": "SKIN DEEP",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574560",
-      "latestPatchPublishedAt": "2026-12-03T18:40:37+00:00",
+      "latestPatchTitle": "For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567579575",
+      "latestPatchPublishedAt": "2026-12-04T17:33:07+00:00",
       "status": "ok"
     },
     {
@@ -378,18 +378,18 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "[09.12]",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577988",
-      "latestPatchPublishedAt": "2026-12-04T13:02:38+00:00",
+      "latestPatchTitle": "Changes on the X-Mas Tree OTS [04.12.2026]",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579001",
+      "latestPatchPublishedAt": "2026-12-04T17:01:17+00:00",
       "status": "ok"
     },
     {
       "game": "Sea of Thieves",
       "appId": 1172620,
       "steamDbUrl": "https://steamdb.info/app/1172620/",
-      "latestPatchTitle": "Размер Sea of Thieves сократился до 53 ГБ в Steam и 26-61 ГБ на консолях",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849827110428339",
-      "latestPatchPublishedAt": "2026-11-19T13:25:40+00:00",
+      "latestPatchTitle": "Sea of Thieves встречает праздничный сезон с Grogmanay, зачарованными парусами и крабом-метателем ножей",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567579090",
+      "latestPatchPublishedAt": "2026-12-04T16:52:12+00:00",
       "status": "ok"
     },
     {
