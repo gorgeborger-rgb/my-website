@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-03T10:07:46.182090+00:00",
+  "generatedAt": "2026-12-04T07:07:27.424676+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "Store Update 2.8.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853002752",
-      "latestPatchPublishedAt": "2026-12-01T10:02:27+00:00",
+      "latestPatchTitle": "ARC Raiders неожиданно появилась в Xbox Game Pass - популярный шутер добавили в подписку без предварительного анонса",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567572591",
+      "latestPatchPublishedAt": "2026-12-03T11:29:17+00:00",
       "status": "ok"
     },
     {
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Upcoming Matchmaking Test - 12/01/2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004646",
-      "latestPatchPublishedAt": "2026-12-01T18:26:31+00:00",
+      "latestPatchTitle": "Apex Legends вернёт праздничный Winter Express - событие начнётся 8 декабря",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567573991",
+      "latestPatchPublishedAt": "2026-12-03T16:50:19+00:00",
       "status": "ok"
     },
     {
@@ -126,9 +126,9 @@
       "game": "Call of Duty",
       "appId": 1938090,
       "steamDbUrl": "https://steamdb.info/app/1938090/",
-      "latestPatchTitle": "Call of Duty: Warzone Season 1 Reloaded Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569924",
-      "latestPatchPublishedAt": "2026-12-02T19:12:42+00:00",
+      "latestPatchTitle": "Call of Duty: Modern Warfare 4 Season 1 Reloaded Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573506",
+      "latestPatchPublishedAt": "2026-12-03T15:14:53+00:00",
       "status": "ok"
     },
     {
@@ -144,9 +144,9 @@
       "game": "Conan Exiles",
       "appId": 440900,
       "steamDbUrl": "https://steamdb.info/app/440900/",
-      "latestPatchTitle": "New in the Bazaar: The City of Sorcerers",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003892",
-      "latestPatchPublishedAt": "2026-12-01T15:26:20+00:00",
+      "latestPatchTitle": "Conan Exiles завершила объединение консольных серверов перед запуском Enhanced",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575616",
+      "latestPatchPublishedAt": "2026-12-03T21:36:34+00:00",
       "status": "ok"
     },
     {
@@ -171,9 +171,9 @@
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "Bohemia Interactive закрывает официальный форум DayZ после 13 лет работы",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567568539",
-      "latestPatchPublishedAt": "2026-12-02T13:08:19+00:00",
+      "latestPatchTitle": "Brace for the Cold Sale!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573185",
+      "latestPatchPublishedAt": "2026-12-03T14:05:56+00:00",
       "status": "ok"
     },
     {
@@ -207,9 +207,9 @@
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Создатели Spec Ops: The Line начали процедуру банкротства",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851095567570216",
-      "latestPatchPublishedAt": "2026-12-02T17:51:19+00:00",
+      "latestPatchTitle": "Dune: Awakening - Hotfix 1.6.0.1 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573191",
+      "latestPatchPublishedAt": "2026-12-03T14:06:55+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Winter Twitch Drops Are Coming",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569350",
-      "latestPatchPublishedAt": "2026-12-02T17:01:21+00:00",
+      "latestPatchTitle": "Gray Zone Warfare's most realistic update yet makes every shot count: \"No more bullet sponges\"",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567574718",
+      "latestPatchPublishedAt": "2026-12-03T17:40:07+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "The Future of Extraction Mode",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567569100",
-      "latestPatchPublishedAt": "2026-12-02T16:00:52+00:00",
+      "latestPatchTitle": "Marathon Symbiosis Update Preview ",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573680",
+      "latestPatchPublishedAt": "2026-12-03T16:00:05+00:00",
       "status": "ok"
     },
     {
@@ -324,18 +324,18 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026: Survival Stage Day 2 is LIVE!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567570472",
-      "latestPatchPublishedAt": "2026-12-02T21:59:08+00:00",
+      "latestPatchTitle": "PGC 2026: Survival Stage Day 3 is LIVE!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
+      "latestPatchPublishedAt": "2026-12-03T20:58:47+00:00",
       "status": "ok"
     },
     {
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld покорила новую вершину в Steam: 99% положительных оценок в 14 тысячах свежих обзоров",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460853004649",
-      "latestPatchPublishedAt": "2026-12-01T18:19:34+00:00",
+      "latestPatchTitle": "Palworld получит обновление Side by Side 15 декабря - игроки смогут завербовать боссов башен",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567576633",
+      "latestPatchPublishedAt": "2026-12-04T06:40:05+00:00",
       "status": "ok"
     },
     {
@@ -351,9 +351,9 @@
       "game": "Rust",
       "appId": 252490,
       "steamDbUrl": "https://steamdb.info/app/252490/",
-      "latestPatchTitle": "Facepunch отложила платную кастомизацию персонажей в Rust из-за опасений за единообразие внешности",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1850460852986192",
-      "latestPatchPublishedAt": "2026-11-26T16:19:56+00:00",
+      "latestPatchTitle": "SKIN DEEP",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574560",
+      "latestPatchPublishedAt": "2026-12-03T18:40:37+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "X-Mas Tree key changes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572097",
-      "latestPatchPublishedAt": "2026-12-03T08:59:37+00:00",
+      "latestPatchTitle": "Changes on OTS",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567574616",
+      "latestPatchPublishedAt": "2026-12-03T18:57:41+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Dragon Tank: T-34-85 (TPO-50) — Flames!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567568690",
-      "latestPatchPublishedAt": "2026-12-02T14:16:12+00:00",
+      "latestPatchTitle": "War Thunder получила трейлер крупного обновления Spectre 35",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567575417",
+      "latestPatchPublishedAt": "2026-12-03T22:22:18+00:00",
       "status": "ok"
     }
   ]
