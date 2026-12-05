@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-05T04:01:00.391949+00:00",
+  "generatedAt": "2026-12-05T13:12:38.267294+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026: Survival Stage Day 3 is LIVE!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567575024",
-      "latestPatchPublishedAt": "2026-12-03T20:58:47+00:00",
+      "latestPatchTitle": "PGC 2026: Survival Stage Day 4 is LIVE!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
+      "latestPatchPublishedAt": "2026-12-05T08:00:17+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Changes on the X-Mas Tree OTS [04.12.2026]",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567579001",
-      "latestPatchPublishedAt": "2026-12-04T17:01:17+00:00",
+      "latestPatchTitle": "A sign from beyond",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581078",
+      "latestPatchPublishedAt": "2026-12-05T09:00:22+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "F-35A: Fifth Generation",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578295",
-      "latestPatchPublishedAt": "2026-12-04T14:15:14+00:00",
+      "latestPatchTitle": "Screenshot Competition – The Final Flash!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580790",
+      "latestPatchPublishedAt": "2026-12-05T05:45:06+00:00",
       "status": "ok"
     }
   ]
