@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-05T13:12:38.267294+00:00",
+  "generatedAt": "2026-12-05T21:18:31.606459+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Трейлер Marathon с новыми режимом Expeditions и испытаниями",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567579826",
-      "latestPatchPublishedAt": "2026-12-04T19:51:55+00:00",
+      "latestPatchTitle": "Bungie не теряет надежды сделать Marathon популярной",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851095567581721",
+      "latestPatchPublishedAt": "2026-12-05T02:59:00+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "A sign from beyond",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581078",
-      "latestPatchPublishedAt": "2026-12-05T09:00:22+00:00",
+      "latestPatchTitle": "Monthly cheaters banlists",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567581694",
+      "latestPatchPublishedAt": "2026-12-05T13:55:47+00:00",
       "status": "ok"
     },
     {
