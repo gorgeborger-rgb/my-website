@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-06T02:26:23.239422+00:00",
+  "generatedAt": "2026-12-06T10:40:10.051742+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026: Survival Stage Day 4 is LIVE!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580985",
-      "latestPatchPublishedAt": "2026-12-05T08:00:17+00:00",
+      "latestPatchTitle": "PGC 2026: Survival Stage Day 5 is LIVE!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567583956",
+      "latestPatchPublishedAt": "2026-12-06T10:09:16+00:00",
       "status": "ok"
     },
     {
