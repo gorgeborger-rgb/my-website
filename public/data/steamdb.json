@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-09T04:29:07.423941+00:00",
+  "generatedAt": "2026-12-09T18:16:04.827507+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,18 +36,18 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "The \"To the Sky\" Harmonization Cycle Has Begun!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853003034",
-      "latestPatchPublishedAt": "2026-12-01T11:35:49+00:00",
+      "latestPatchTitle": "Update 0.5.0.93",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109913",
+      "latestPatchPublishedAt": "2026-12-09T10:59:04+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Get 25% Off Gold and Learning Points",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577343",
-      "latestPatchPublishedAt": "2026-12-04T10:27:39+00:00",
+      "latestPatchTitle": "Creator Spotlight: Fire",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109788",
+      "latestPatchPublishedAt": "2026-12-09T10:23:20+00:00",
       "status": "ok"
     },
     {
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev Log: The Test Server Is live!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577514",
-      "latestPatchPublishedAt": "2026-12-04T11:06:27+00:00",
+      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 9th",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110395",
+      "latestPatchPublishedAt": "2026-12-09T13:35:02+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev Log: The Test Server Is live!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567577514",
-      "latestPatchPublishedAt": "2026-12-04T11:06:27+00:00",
+      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 9th",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110395",
+      "latestPatchPublishedAt": "2026-12-09T13:35:02+00:00",
       "status": "ok"
     },
     {
@@ -133,11 +133,11 @@
     },
     {
       "game": "Chess",
-      "appId": 4163030,
-      "steamDbUrl": "https://steamdb.info/app/4163030/",
-      "latestPatchTitle": "meow meoow NEW DLC - SAMURAI CATS!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706695379",
-      "latestPatchPublishedAt": "2026-10-20T13:54:29+00:00",
+      "appId": 3820000,
+      "steamDbUrl": "https://steamdb.info/app/3820000/",
+      "latestPatchTitle": "BOT.vinnik Chess Masters Academy is out now!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592227",
+      "latestPatchPublishedAt": "2026-12-08T17:13:26+00:00",
       "status": "ok"
     },
     {
@@ -207,9 +207,9 @@
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Dune: Awakening - Hotfix 1.6.0.1 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573191",
-      "latestPatchPublishedAt": "2026-12-03T14:06:55+00:00",
+      "latestPatchTitle": "Water Crisis – A new event Is Live",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109647",
+      "latestPatchPublishedAt": "2026-12-09T09:33:14+00:00",
       "status": "ok"
     },
     {
@@ -270,27 +270,27 @@
       "game": "Hunt: Showdown",
       "appId": 594650,
       "steamDbUrl": "https://steamdb.info/app/594650/",
-      "latestPatchTitle": "Temporary solution for players with blocked DLLs",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592503",
-      "latestPatchPublishedAt": "2026-12-08T18:09:56+00:00",
+      "latestPatchTitle": "DLC Pearl of the Bayou is out now",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110891",
+      "latestPatchPublishedAt": "2026-12-09T15:37:17+00:00",
       "status": "ok"
     },
     {
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "В Marathon добавили режим Deathmatch с возрождениями",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137108449",
-      "latestPatchPublishedAt": "2026-12-08T23:54:55+00:00",
+      "latestPatchTitle": "Охота на жуков: Онлайн Marathon подскочил в 10 раз после выхода PvE-режима",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851729137110672",
+      "latestPatchPublishedAt": "2026-12-09T12:13:10+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Marvel Rivals показала геймплейный трейлер Дракулы - он станет танком и присоединится к игре 11 декабря",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567592569",
-      "latestPatchPublishedAt": "2026-12-08T18:20:50+00:00",
+      "latestPatchTitle": "Разработчики Marvel Rivals опубликовал дорожную карту второй половины 11 сезона",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137111242",
+      "latestPatchPublishedAt": "2026-12-09T16:52:05+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026: Grand Finals Participants Revealed!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588005",
-      "latestPatchPublishedAt": "2026-12-07T16:02:42+00:00",
+      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
+      "latestPatchPublishedAt": "2026-12-09T07:00:42+00:00",
       "status": "ok"
     },
     {
@@ -378,18 +378,18 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Warning, storm incoming!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591905",
-      "latestPatchPublishedAt": "2026-12-08T16:02:36+00:00",
+      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110545",
+      "latestPatchPublishedAt": "2026-12-09T14:04:55+00:00",
       "status": "ok"
     },
     {
       "game": "Sea of Thieves",
       "appId": 1172620,
       "steamDbUrl": "https://steamdb.info/app/1172620/",
-      "latestPatchTitle": "Sea of Thieves встречает праздничный сезон с Grogmanay, зачарованными парусами и крабом-метателем ножей",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567579090",
-      "latestPatchPublishedAt": "2026-12-04T16:52:12+00:00",
+      "latestPatchTitle": "This Month in Sea of Thieves: December 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110289",
+      "latestPatchPublishedAt": "2026-12-09T13:00:21+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567592771",
-      "latestPatchPublishedAt": "2026-12-08T15:49:50+00:00",
+      "latestPatchTitle": "Submarines in War Thunder!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110745",
+      "latestPatchPublishedAt": "2026-12-09T15:05:07+00:00",
       "status": "ok"
     }
   ]
