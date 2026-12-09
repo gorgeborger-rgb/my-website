@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-08T19:56:06.762992+00:00",
+  "generatedAt": "2026-12-09T04:29:07.423941+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Drop into the cold zone in style",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567588736",
-      "latestPatchPublishedAt": "2026-12-07T19:13:15+00:00",
+      "latestPatchTitle": "Apex Legends™: Winter Express Event",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567593082",
+      "latestPatchPublishedAt": "2026-12-08T21:29:27+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Marathon Update 1.3.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592451",
-      "latestPatchPublishedAt": "2026-12-08T18:00:08+00:00",
+      "latestPatchTitle": "В Marathon добавили режим Deathmatch с возрождениями",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137108449",
+      "latestPatchPublishedAt": "2026-12-08T23:54:55+00:00",
       "status": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "[REPLAY] Check out Doc's new Healing Gadget in Operation Vital Signal",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572088",
-      "latestPatchPublishedAt": "2026-12-03T08:52:58+00:00",
+      "latestPatchTitle": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567574813",
+      "latestPatchPublishedAt": "2026-12-03T19:07:00+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Nuclear Escalation: Coastal Missile Systems",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591643",
-      "latestPatchPublishedAt": "2026-12-08T15:06:11+00:00",
+      "latestPatchTitle": "The War Thunder forums are soon to close, which I'm sure will definitely stop classified military documents being posted on the new Discord instead",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567592771",
+      "latestPatchPublishedAt": "2026-12-08T15:49:50+00:00",
       "status": "ok"
     }
   ]
