@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-09T18:16:04.827507+00:00",
+  "generatedAt": "2026-12-10T07:39:40.956127+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "В ARC Raiders вышло обновление Flickering Flames: Part 2",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851095567592259",
-      "latestPatchPublishedAt": "2026-12-08T15:57:50+00:00",
+      "latestPatchTitle": "Соломенный баран и 2400 токенов: в ARC Raiders вышел косметический набор Shepherd",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137111553",
+      "latestPatchPublishedAt": "2026-12-09T17:51:51+00:00",
       "status": "ok"
     },
     {
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Apex Legends™: Winter Express Event",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567593082",
-      "latestPatchPublishedAt": "2026-12-08T21:29:27+00:00",
+      "latestPatchTitle": "Apex Legends: Latest Update - 12/09/2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
+      "latestPatchPublishedAt": "2026-12-09T21:08:35+00:00",
       "status": "ok"
     },
     {
@@ -133,11 +133,11 @@
     },
     {
       "game": "Chess",
-      "appId": 3820000,
-      "steamDbUrl": "https://steamdb.info/app/3820000/",
-      "latestPatchTitle": "BOT.vinnik Chess Masters Academy is out now!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592227",
-      "latestPatchPublishedAt": "2026-12-08T17:13:26+00:00",
+      "appId": 4163030,
+      "steamDbUrl": "https://steamdb.info/app/4163030/",
+      "latestPatchTitle": "meow meoow NEW DLC - SAMURAI CATS!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1846651706695379",
+      "latestPatchPublishedAt": "2026-10-20T13:54:29+00:00",
       "status": "ok"
     },
     {
@@ -333,18 +333,18 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld Side by Side update launches December 15",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851095567576920",
-      "latestPatchPublishedAt": "2026-12-04T08:19:08+00:00",
+      "latestPatchTitle": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
+      "latestPatchPublishedAt": "2026-12-10T07:29:38+00:00",
       "status": "ok"
     },
     {
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "German Ubisoft employees pen scathing open letter over the studio's RTO mandate, claiming staff were \"discouraged from taking legal action against\" the company",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851095567574813",
-      "latestPatchPublishedAt": "2026-12-03T19:07:00+00:00",
+      "latestPatchTitle": "Владельцы Radeon RX 9070 XT получают временные блокировки в Rainbow Six Siege из-за постоянных вылетов игры",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113286",
+      "latestPatchPublishedAt": "2026-12-10T06:54:30+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110545",
-      "latestPatchPublishedAt": "2026-12-09T14:04:55+00:00",
+      "latestPatchTitle": "Over 62,000 players online! What's all the hype in the Zone?",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111538",
+      "latestPatchPublishedAt": "2026-12-09T18:44:14+00:00",
       "status": "ok"
     },
     {
