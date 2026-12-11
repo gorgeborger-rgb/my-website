@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-11T00:39:50.081590+00:00",
+  "generatedAt": "2026-12-11T15:46:19.318176+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,9 +18,9 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "Community Crunch 535: Prepare to Soar!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567580343",
-      "latestPatchPublishedAt": "2026-12-05T00:38:07+00:00",
+      "latestPatchTitle": "ARK: Dragontopia and ARK Galaxy Wars available now!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117764",
+      "latestPatchPublishedAt": "2026-12-11T05:26:21+00:00",
       "status": "ok"
     },
     {
@@ -36,27 +36,27 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.0.93",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109913",
-      "latestPatchPublishedAt": "2026-12-09T10:59:04+00:00",
+      "latestPatchTitle": "Update 0.5.0.94",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118538",
+      "latestPatchPublishedAt": "2026-12-11T09:26:16+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Updates From the Devs",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113884",
-      "latestPatchPublishedAt": "2026-12-10T10:03:16+00:00",
+      "latestPatchTitle": "33% Off the Barbarian, Gold, and Learning Points",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119028",
+      "latestPatchPublishedAt": "2026-12-11T11:45:34+00:00",
       "status": "ok"
     },
     {
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Apex Legends: Latest Update - 12/09/2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111927",
-      "latestPatchPublishedAt": "2026-12-09T21:08:35+00:00",
+      "latestPatchTitle": "Apex Legends: Latest Update 12/10/2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116747",
+      "latestPatchPublishedAt": "2026-12-11T00:55:30+00:00",
       "status": "ok"
     },
     {
@@ -214,10 +214,10 @@
     },
     {
       "game": "EFT",
-      "appId": 1144300,
-      "steamDbUrl": "https://steamdb.info/app/1144300/",
+      "appId": 1145030,
+      "steamDbUrl": "https://steamdb.info/app/1145030/",
       "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612045",
       "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
       "status": "ok"
     },
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "2026 Steam Awards nomination!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980892",
-      "latestPatchPublishedAt": "2026-11-25T12:01:21+00:00",
+      "latestPatchTitle": "Escape from Tarkov x Gray Zone Warfare bundle!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119286",
+      "latestPatchPublishedAt": "2026-12-11T13:03:25+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Hotfix 0.5.2.2 Now Live - Changelog",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591018",
-      "latestPatchPublishedAt": "2026-12-08T12:00:54+00:00",
+      "latestPatchTitle": "Allied Ops: Gray Zone Warfare and Escape from Tarkov Join Forces",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119273",
+      "latestPatchPublishedAt": "2026-12-11T13:01:33+00:00",
       "status": "ok"
     },
     {
@@ -279,18 +279,18 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Охота на жуков: Онлайн Marathon подскочил в 10 раз после выхода PvE-режима",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1851729137110672",
-      "latestPatchPublishedAt": "2026-12-09T12:13:10+00:00",
+      "latestPatchTitle": "Аналитики оценили продажи Marathon в 1,8 млн копи - две трети пришлись на Steam",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137118098",
+      "latestPatchPublishedAt": "2026-12-11T07:09:35+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Kingdom Hearts 4 и Marvel Rivals могут получить новые трейлеры на The Game Awards 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114240",
-      "latestPatchPublishedAt": "2026-12-10T11:52:20+00:00",
+      "latestPatchTitle": "NetEase показала трейлер Доктора Дума для Marvel Rivals перед выходом 12-го сезона",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137117700",
+      "latestPatchPublishedAt": "2026-12-11T05:03:56+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (11/30~12/6)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109291",
-      "latestPatchPublishedAt": "2026-12-09T07:00:42+00:00",
+      "latestPatchTitle": "PGC 2026 Grand Finals Day 2 is LIVE!!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
+      "latestPatchPublishedAt": "2026-12-11T15:09:24+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Server Maintenance",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115138",
-      "latestPatchPublishedAt": "2026-12-10T15:58:07+00:00",
+      "latestPatchTitle": "+50% Season Pass Progression",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118781",
+      "latestPatchPublishedAt": "2026-12-11T10:31:45+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "War Thunder готовит Spectre 35 с истребителями F-35 и J-35 - обновление впервые добавит в игру стелс-технологии",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116564",
-      "latestPatchPublishedAt": "2026-12-10T22:54:53+00:00",
+      "latestPatchTitle": "Work-In-Progress: Infantry Confrontation",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118861",
+      "latestPatchPublishedAt": "2026-12-11T10:53:31+00:00",
       "status": "ok"
     }
   ]
