@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-10T07:39:40.956127+00:00",
+  "generatedAt": "2026-12-11T00:39:50.081590+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -45,9 +45,9 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Creator Spotlight: Fire",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109788",
-      "latestPatchPublishedAt": "2026-12-09T10:23:20+00:00",
+      "latestPatchTitle": "Updates From the Devs",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137113884",
+      "latestPatchPublishedAt": "2026-12-10T10:03:16+00:00",
       "status": "ok"
     },
     {
@@ -90,9 +90,9 @@
       "game": "Arma Reforger",
       "appId": 1874880,
       "steamDbUrl": "https://steamdb.info/app/1874880/",
-      "latestPatchTitle": "Black Friday Sale",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852989963",
-      "latestPatchPublishedAt": "2026-11-27T15:00:35+00:00",
+      "latestPatchTitle": "1.9.0.47 Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114379",
+      "latestPatchPublishedAt": "2026-12-10T12:55:18+00:00",
       "status": "ok"
     },
     {
@@ -117,9 +117,9 @@
       "game": "Beasts of Bermuda",
       "appId": 719890,
       "steamDbUrl": "https://steamdb.info/app/719890/",
-      "latestPatchTitle": "A Spooky Mini-Patch",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1847920302241453",
-      "latestPatchPublishedAt": "2026-10-31T07:16:33+00:00",
+      "latestPatchTitle": "DevBlog #03 - What's to come & PTB Announcement",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114231",
+      "latestPatchPublishedAt": "2026-12-10T12:00:45+00:00",
       "status": "ok"
     },
     {
@@ -180,9 +180,9 @@
       "game": "Dead by Daylight",
       "appId": 381210,
       "steamDbUrl": "https://steamdb.info/app/381210/",
-      "latestPatchTitle": "10.3.2 | Bugfix Patch",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591880",
-      "latestPatchPublishedAt": "2026-12-08T16:00:46+00:00",
+      "latestPatchTitle": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
+      "latestPatchPublishedAt": "2026-12-10T18:51:00+00:00",
       "status": "ok"
     },
     {
@@ -198,18 +198,18 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567586660",
-      "latestPatchPublishedAt": "2026-12-07T09:25:41+00:00",
+      "latestPatchTitle": "Cozy Winter Is Coming & Mid-Season Balance Adjustments",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114405",
+      "latestPatchPublishedAt": "2026-12-10T13:00:47+00:00",
       "status": "ok"
     },
     {
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Water Crisis – A new event Is Live",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137109647",
-      "latestPatchPublishedAt": "2026-12-09T09:33:14+00:00",
+      "latestPatchTitle": "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114187",
+      "latestPatchPublishedAt": "2026-12-10T11:44:30+00:00",
       "status": "ok"
     },
     {
@@ -288,9 +288,9 @@
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Разработчики Marvel Rivals опубликовал дорожную карту второй половины 11 сезона",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137111242",
-      "latestPatchPublishedAt": "2026-12-09T16:52:05+00:00",
+      "latestPatchTitle": "Kingdom Hearts 4 и Marvel Rivals могут получить новые трейлеры на The Game Awards 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137114240",
+      "latestPatchPublishedAt": "2026-12-10T11:52:20+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld осталась без крупных игровых наград в 2026 году - Pocketpair надеется на поддержку фанатов в Steam Awards",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113380",
-      "latestPatchPublishedAt": "2026-12-10T07:29:38+00:00",
+      "latestPatchTitle": "Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000",
+      "latestPatchPublishedAt": "2026-12-10T19:28:50+00:00",
       "status": "ok"
     },
     {
@@ -378,18 +378,18 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Over 62,000 players online! What's all the hype in the Zone?",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137111538",
-      "latestPatchPublishedAt": "2026-12-09T18:44:14+00:00",
+      "latestPatchTitle": "Server Maintenance",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137115138",
+      "latestPatchPublishedAt": "2026-12-10T15:58:07+00:00",
       "status": "ok"
     },
     {
       "game": "Sea of Thieves",
       "appId": 1172620,
       "steamDbUrl": "https://steamdb.info/app/1172620/",
-      "latestPatchTitle": "This Month in Sea of Thieves: December 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110289",
-      "latestPatchPublishedAt": "2026-12-09T13:00:21+00:00",
+      "latestPatchTitle": "Sea of Thieves Release Notes – 3.10.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114549",
+      "latestPatchPublishedAt": "2026-12-10T13:45:17+00:00",
       "status": "ok"
     },
     {
@@ -405,9 +405,9 @@
       "game": "The Finals",
       "appId": 2073850,
       "steamDbUrl": "https://steamdb.info/app/2073850/",
-      "latestPatchTitle": "Update 12.6.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567572273",
-      "latestPatchPublishedAt": "2026-12-03T09:59:19+00:00",
+      "latestPatchTitle": "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137114053",
+      "latestPatchPublishedAt": "2026-12-10T10:48:01+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Submarines in War Thunder!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110745",
-      "latestPatchPublishedAt": "2026-12-09T15:05:07+00:00",
+      "latestPatchTitle": "War Thunder готовит Spectre 35 с истребителями F-35 и J-35 - обновление впервые добавит в игру стелс-технологии",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116564",
+      "latestPatchPublishedAt": "2026-12-10T22:54:53+00:00",
       "status": "ok"
     }
   ]
