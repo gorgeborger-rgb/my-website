@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-12T07:52:43.112662+00:00",
+  "generatedAt": "2026-12-12T23:33:36.865744+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -153,9 +153,9 @@
       "game": "Counter-Strike 2",
       "appId": 730,
       "steamDbUrl": "https://steamdb.info/app/730/",
-      "latestPatchTitle": "Playoffs at the PGL Singapore Major",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567592272",
-      "latestPatchPublishedAt": "2026-12-08T17:21:42+00:00",
+      "latestPatchTitle": "The PGL Singapore Major Grand Finals",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
+      "latestPatchPublishedAt": "2026-12-12T19:02:20+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "From Symbiosis to Evolved",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120490",
-      "latestPatchPublishedAt": "2026-12-11T17:33:14+00:00",
+      "latestPatchTitle": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137123820",
+      "latestPatchPublishedAt": "2026-12-12T17:11:00+00:00",
       "status": "ok"
     },
     {
@@ -324,18 +324,18 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026 Grand Finals Day 2 is LIVE!!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119819",
-      "latestPatchPublishedAt": "2026-12-11T15:09:24+00:00",
+      "latestPatchTitle": "PGC 2026 Grand Finals Day 3 is LIVE!!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123532",
+      "latestPatchPublishedAt": "2026-12-12T16:00:23+00:00",
       "status": "ok"
     },
     {
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld стала временно бесплатной в Steam до 15 декабря в честь выхода обновления v1.1",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137116000",
-      "latestPatchPublishedAt": "2026-12-10T19:28:50+00:00",
+      "latestPatchTitle": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
+      "latestPatchPublishedAt": "2026-12-12T15:52:32+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Hotfix [11.12.2026]",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121619",
-      "latestPatchPublishedAt": "2026-12-11T23:22:29+00:00",
+      "latestPatchTitle": "Meltdown",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122725",
+      "latestPatchPublishedAt": "2026-12-12T09:58:55+00:00",
       "status": "ok"
     },
     {
