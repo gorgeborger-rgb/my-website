@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-11T15:46:19.318176+00:00",
+  "generatedAt": "2026-12-12T07:52:43.112662+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,9 +18,9 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "ARK: Dragontopia and ARK Galaxy Wars available now!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117764",
-      "latestPatchPublishedAt": "2026-12-11T05:26:21+00:00",
+      "latestPatchTitle": "В Steam начались бесплатные выходные в ARK: Survival Ascended - сыграть можно до 17 декабря",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137122491",
+      "latestPatchPublishedAt": "2026-12-12T07:31:33+00:00",
       "status": "ok"
     },
     {
@@ -214,10 +214,10 @@
     },
     {
       "game": "EFT",
-      "appId": 1145030,
-      "steamDbUrl": "https://steamdb.info/app/1145030/",
+      "appId": 1144300,
+      "steamDbUrl": "https://steamdb.info/app/1144300/",
       "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612045",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
       "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
       "status": "ok"
     },
@@ -279,18 +279,18 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Аналитики оценили продажи Marathon в 1,8 млн копи - две трети пришлись на Steam",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137118098",
-      "latestPatchPublishedAt": "2026-12-11T07:09:35+00:00",
+      "latestPatchTitle": "From Symbiosis to Evolved",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120490",
+      "latestPatchPublishedAt": "2026-12-11T17:33:14+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "NetEase показала трейлер Доктора Дума для Marvel Rivals перед выходом 12-го сезона",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137117700",
-      "latestPatchPublishedAt": "2026-12-11T05:03:56+00:00",
+      "latestPatchTitle": "В Marvel Rivals представили Дракулу — Повелителя тьмы",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137122032",
+      "latestPatchPublishedAt": "2026-12-12T01:54:39+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "+50% Season Pass Progression",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118781",
-      "latestPatchPublishedAt": "2026-12-11T10:31:45+00:00",
+      "latestPatchTitle": "Hotfix [11.12.2026]",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137121619",
+      "latestPatchPublishedAt": "2026-12-11T23:22:29+00:00",
       "status": "ok"
     },
     {
@@ -396,9 +396,9 @@
       "game": "Squad",
       "appId": 393380,
       "steamDbUrl": "https://steamdb.info/app/393380/",
-      "latestPatchTitle": "THE WRENCH: FALL 2026 - PART 3: MODS",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852982440",
-      "latestPatchPublishedAt": "2026-11-25T18:09:54+00:00",
+      "latestPatchTitle": "Squad Update 10.7 Release Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120534",
+      "latestPatchPublishedAt": "2026-12-11T17:44:37+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Work-In-Progress: Infantry Confrontation",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118861",
-      "latestPatchPublishedAt": "2026-12-11T10:53:31+00:00",
+      "latestPatchTitle": "MMPM: Missile Payload",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122345",
+      "latestPatchPublishedAt": "2026-12-12T06:00:18+00:00",
       "status": "ok"
     }
   ]
