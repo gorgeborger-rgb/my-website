@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-12T23:33:36.865744+00:00",
+  "generatedAt": "2026-12-13T10:14:16.406064+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -27,9 +27,9 @@
       "game": "ARK Survival Evolved",
       "appId": 346110,
       "steamDbUrl": "https://steamdb.info/app/346110/",
-      "latestPatchTitle": "ARK Franchise Sale!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1837955055357193",
-      "latestPatchPublishedAt": "2026-07-10T15:24:47+00:00",
+      "latestPatchTitle": "ARK: Dragontopia and ARK Galaxy Wars available now!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125215",
+      "latestPatchPublishedAt": "2026-12-13T06:33:25+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PGC 2026 Grand Finals Day 3 is LIVE!!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123532",
-      "latestPatchPublishedAt": "2026-12-12T16:00:23+00:00",
+      "latestPatchTitle": "2027 PUBG Esports: New Competition, New Stories",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125385",
+      "latestPatchPublishedAt": "2026-12-13T08:08:14+00:00",
       "status": "ok"
     },
     {
