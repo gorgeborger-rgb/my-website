@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-13T10:14:16.406064+00:00",
+  "generatedAt": "2026-12-14T01:57:02.780696+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov x Gray Zone Warfare bundle!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119286",
-      "latestPatchPublishedAt": "2026-12-11T13:03:25+00:00",
+      "latestPatchTitle": "Escape from Tarkov отключили на неопределённый срок - Battlestate Games готовит компенсации",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137127345",
+      "latestPatchPublishedAt": "2026-12-13T22:01:34+00:00",
       "status": "ok"
     },
     {
