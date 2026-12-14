@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-14T01:57:02.780696+00:00",
+  "generatedAt": "2026-12-14T16:50:00.789542+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -171,9 +171,9 @@
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "Brace for the Cold Sale!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567573185",
-      "latestPatchPublishedAt": "2026-12-03T14:05:56+00:00",
+      "latestPatchTitle": "DayZ Christmas 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129218",
+      "latestPatchPublishedAt": "2026-12-14T13:23:17+00:00",
       "status": "ok"
     },
     {
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "Cozy Winter Is Coming & Mid-Season Balance Adjustments",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114405",
-      "latestPatchPublishedAt": "2026-12-10T13:00:47+00:00",
+      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128633",
+      "latestPatchPublishedAt": "2026-12-14T09:59:48+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov отключили на неопределённый срок - Battlestate Games готовит компенсации",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137127345",
-      "latestPatchPublishedAt": "2026-12-13T22:01:34+00:00",
+      "latestPatchTitle": "Escape from Tarkov остаётся недоступна почти 24 часа после внезапного отключения серверов",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137130026",
+      "latestPatchPublishedAt": "2026-12-14T16:31:59+00:00",
       "status": "ok"
     },
     {
@@ -261,9 +261,9 @@
       "game": "Hell Let Loose",
       "appId": 686810,
       "steamDbUrl": "https://steamdb.info/app/686810/",
-      "latestPatchTitle": "В новом обновлении Hell Let Loose добавится замёрзшее поле боя у озера Балатон",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1849192144184677",
-      "latestPatchPublishedAt": "2026-11-12T17:51:02+00:00",
+      "latestPatchTitle": "Update 22 | Full Changelog | Live Now",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128814",
+      "latestPatchPublishedAt": "2026-12-14T11:00:55+00:00",
       "status": "ok"
     },
     {
@@ -378,18 +378,18 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Meltdown",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122725",
-      "latestPatchPublishedAt": "2026-12-12T09:58:55+00:00",
+      "latestPatchTitle": "Have you sent your letter yet?",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128948",
+      "latestPatchPublishedAt": "2026-12-14T11:57:31+00:00",
       "status": "ok"
     },
     {
       "game": "Sea of Thieves",
       "appId": 1172620,
       "steamDbUrl": "https://steamdb.info/app/1172620/",
-      "latestPatchTitle": "Sea of Thieves Release Notes – 3.10.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114549",
-      "latestPatchPublishedAt": "2026-12-10T13:45:17+00:00",
+      "latestPatchTitle": "Stride into the Spotlight in Sea of Thieves Season 22",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129014",
+      "latestPatchPublishedAt": "2026-12-14T12:20:07+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "MMPM: Missile Payload",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137122345",
-      "latestPatchPublishedAt": "2026-12-12T06:00:18+00:00",
+      "latestPatchTitle": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
+      "latestPatchPublishedAt": "2026-12-14T15:01:18+00:00",
       "status": "ok"
     }
   ]
