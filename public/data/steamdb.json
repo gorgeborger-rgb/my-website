@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-14T16:50:00.789542+00:00",
+  "generatedAt": "2026-12-15T13:03:29.063856+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "Соломенный баран и 2400 токенов: в ARC Raiders вышел косметический набор Shepherd",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137111553",
-      "latestPatchPublishedAt": "2026-12-09T17:51:51+00:00",
+      "latestPatchTitle": "Store Update 2.10.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132783",
+      "latestPatchPublishedAt": "2026-12-15T10:03:28+00:00",
       "status": "ok"
     },
     {
@@ -45,18 +45,18 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "33% Off the Barbarian, Gold, and Learning Points",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119028",
-      "latestPatchPublishedAt": "2026-12-11T11:45:34+00:00",
+      "latestPatchTitle": "Dev Talk: 2026 in Review",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133251",
+      "latestPatchPublishedAt": "2026-12-15T12:02:57+00:00",
       "status": "ok"
     },
     {
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Apex Legends: Latest Update 12/10/2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137116747",
-      "latestPatchPublishedAt": "2026-12-11T00:55:30+00:00",
+      "latestPatchTitle": "Apex Legends: Latest Update 12/14/2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
+      "latestPatchPublishedAt": "2026-12-14T19:24:05+00:00",
       "status": "ok"
     },
     {
@@ -189,9 +189,9 @@
       "game": "Deadside",
       "appId": 895400,
       "steamDbUrl": "https://steamdb.info/app/895400/",
-      "latestPatchTitle": "Update 1.13: Vehicle Shooting, Mini-Bosses, Squad Re-work",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852980261",
-      "latestPatchPublishedAt": "2026-11-25T08:17:10+00:00",
+      "latestPatchTitle": "Major Update 1.14: BRDM-2M, RPG-7, New Holiday Event",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132934",
+      "latestPatchPublishedAt": "2026-12-15T10:23:06+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov остаётся недоступна почти 24 часа после внезапного отключения серверов",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137130026",
-      "latestPatchPublishedAt": "2026-12-14T16:31:59+00:00",
+      "latestPatchTitle": "Серверы Escape from Tarkov заработали после почти 28 часов простоя",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131319",
+      "latestPatchPublishedAt": "2026-12-14T22:28:54+00:00",
       "status": "ok"
     },
     {
@@ -270,9 +270,9 @@
       "game": "Hunt: Showdown",
       "appId": 594650,
       "steamDbUrl": "https://steamdb.info/app/594650/",
-      "latestPatchTitle": "DLC Pearl of the Bayou is out now",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110891",
-      "latestPatchPublishedAt": "2026-12-09T15:37:17+00:00",
+      "latestPatchTitle": "2.10.1 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133194",
+      "latestPatchPublishedAt": "2026-12-15T11:43:45+00:00",
       "status": "ok"
     },
     {
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List Decmber 8st",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567591250",
-      "latestPatchPublishedAt": "2026-12-08T13:22:04+00:00",
+      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List December 15th",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
+      "latestPatchPublishedAt": "2026-12-15T11:38:51+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld получила новый трейлер обновления Side by Side - теперь боссы башен смогут стать вашими союзниками",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137123556",
-      "latestPatchPublishedAt": "2026-12-12T15:52:32+00:00",
+      "latestPatchTitle": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102",
+      "latestPatchPublishedAt": "2026-12-15T11:10:41+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Aircraft & Helicopter Camera & Interface Improvements in the Spectre 35 Update!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129583",
-      "latestPatchPublishedAt": "2026-12-14T15:01:18+00:00",
+      "latestPatchTitle": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133104",
+      "latestPatchPublishedAt": "2026-12-15T11:15:49+00:00",
       "status": "ok"
     }
   ]
