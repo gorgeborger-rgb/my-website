@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-15T13:03:29.063856+00:00",
+  "generatedAt": "2026-12-16T06:28:27.070333+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,18 +18,18 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "В Steam начались бесплатные выходные в ARK: Survival Ascended - сыграть можно до 17 декабря",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137122491",
-      "latestPatchPublishedAt": "2026-12-12T07:31:33+00:00",
+      "latestPatchTitle": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "latestPatchPublishedAt": "2026-12-15T09:00:00+00:00",
       "status": "ok"
     },
     {
       "game": "ARK Survival Evolved",
       "appId": 346110,
       "steamDbUrl": "https://steamdb.info/app/346110/",
-      "latestPatchTitle": "ARK: Dragontopia and ARK Galaxy Wars available now!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125215",
-      "latestPatchPublishedAt": "2026-12-13T06:33:25+00:00",
+      "latestPatchTitle": "ARK: The Survival of the Fittest Playtest Begins on December 17",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722476",
+      "latestPatchPublishedAt": "2026-12-15T23:52:23+00:00",
       "status": "ok"
     },
     {
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Apex Legends: Latest Update 12/14/2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137130705",
-      "latestPatchPublishedAt": "2026-12-14T19:24:05+00:00",
+      "latestPatchTitle": "СМИ: Дэвид Литч возглавит съемки фильма по Apex Legends",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
+      "latestPatchPublishedAt": "2026-12-16T05:50:51+00:00",
       "status": "ok"
     },
     {
@@ -180,9 +180,9 @@
       "game": "Dead by Daylight",
       "appId": 381210,
       "steamDbUrl": "https://steamdb.info/app/381210/",
-      "latestPatchTitle": "В Dead by Daylight вышла коллекция по «Скуби-Ду»",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137115969",
-      "latestPatchPublishedAt": "2026-12-10T18:51:00+00:00",
+      "latestPatchTitle": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
+      "latestPatchPublishedAt": "2026-12-15T09:00:00+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Allied Ops: Gray Zone Warfare and Escape from Tarkov Join Forces",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137119273",
-      "latestPatchPublishedAt": "2026-12-11T13:01:33+00:00",
+      "latestPatchTitle": "Join Us for the Christmas Dev Stream",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134113",
+      "latestPatchPublishedAt": "2026-12-15T16:03:15+00:00",
       "status": "ok"
     },
     {
@@ -279,18 +279,18 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "As Symbiosis breathes a bit more life back into Marathon, Bungie detail new PvP modes and how that big March update will let you individualise your shell more",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Rock, Paper, Shotgun/1851729137123820",
-      "latestPatchPublishedAt": "2026-12-12T17:11:00+00:00",
+      "latestPatchTitle": "Marathon Update 1.3.0.1",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134645",
+      "latestPatchPublishedAt": "2026-12-15T18:00:04+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "В Marvel Rivals представили Дракулу — Повелителя тьмы",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137122032",
-      "latestPatchPublishedAt": "2026-12-12T01:54:39+00:00",
+      "latestPatchTitle": "Marvel Rivals has a throwing epidemic, but NetEase has acted quickly, banning 'several accounts' found guilty of intentional deranking",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137134587",
+      "latestPatchPublishedAt": "2026-12-15T17:39:14+00:00",
       "status": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "Владельцы Radeon RX 9070 XT получают временные блокировки в Rainbow Six Siege из-за постоянных вылетов игры",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137113286",
-      "latestPatchPublishedAt": "2026-12-10T06:54:30+00:00",
+      "latestPatchTitle": "Freeze For All Is Back",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133800",
+      "latestPatchPublishedAt": "2026-12-15T15:00:56+00:00",
       "status": "ok"
     },
     {
@@ -369,18 +369,18 @@
       "game": "SMITE 2",
       "appId": 2437170,
       "steamDbUrl": "https://steamdb.info/app/2437170/",
-      "latestPatchTitle": "The Vigilant Update",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460853004159",
-      "latestPatchPublishedAt": "2026-12-01T16:38:01+00:00",
+      "latestPatchTitle": "Protector of the Dead Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133473",
+      "latestPatchPublishedAt": "2026-12-15T13:27:01+00:00",
       "status": "ok"
     },
     {
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Have you sent your letter yet?",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128948",
-      "latestPatchPublishedAt": "2026-12-14T11:57:31+00:00",
+      "latestPatchTitle": "Server Maintenance",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134056",
+      "latestPatchPublishedAt": "2026-12-15T15:54:46+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "The Vickers GBT 155 is Available at a Discount for Golden Eagles!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133104",
-      "latestPatchPublishedAt": "2026-12-15T11:15:49+00:00",
+      "latestPatchTitle": "Planned Technical Works on 16.12.2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134794",
+      "latestPatchPublishedAt": "2026-12-15T18:23:56+00:00",
       "status": "ok"
     }
   ]
