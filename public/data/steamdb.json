@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-16T17:28:41.437518+00:00",
+  "generatedAt": "2026-12-16T23:29:48.193454+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "СМИ: Дэвид Литч возглавит съемки фильма по Apex Legends",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723272",
-      "latestPatchPublishedAt": "2026-12-16T05:50:51+00:00",
+      "latestPatchTitle": "Anti-Cheat Enforcement Update - 12/16/2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
+      "latestPatchPublishedAt": "2026-12-16T18:08:31+00:00",
       "status": "ok"
     },
     {
@@ -153,9 +153,9 @@
       "game": "Counter-Strike 2",
       "appId": 730,
       "steamDbUrl": "https://steamdb.info/app/730/",
-      "latestPatchTitle": "The PGL Singapore Major Grand Finals",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137123967",
-      "latestPatchPublishedAt": "2026-12-12T19:02:20+00:00",
+      "latestPatchTitle": "Counter-Strike 2 Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726828",
+      "latestPatchPublishedAt": "2026-12-16T23:09:53+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Marathon получила патч 1.3.0.1 - Bungie исправила вылеты, ошибки интерфейса и упростила одно из испытаний",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723589",
-      "latestPatchPublishedAt": "2026-12-16T08:13:50+00:00",
+      "latestPatchTitle": "Bungie анонсировала бесплатную стартовую версию Marathon - она выйдет в марте вместе с обновлением Evolved",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463726286",
+      "latestPatchPublishedAt": "2026-12-16T19:56:09+00:00",
       "status": "ok"
     },
     {
@@ -396,9 +396,9 @@
       "game": "Squad",
       "appId": 393380,
       "steamDbUrl": "https://steamdb.info/app/393380/",
-      "latestPatchTitle": "Squad Update 10.7 Release Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137120534",
-      "latestPatchPublishedAt": "2026-12-11T17:44:37+00:00",
+      "latestPatchTitle": "Squad Hotfix 10.7.1 Release Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463726479",
+      "latestPatchPublishedAt": "2026-12-16T20:59:44+00:00",
       "status": "ok"
     },
     {
