@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-16T06:28:27.070333+00:00",
+  "generatedAt": "2026-12-16T17:28:41.437518+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -189,9 +189,9 @@
       "game": "Deadside",
       "appId": 895400,
       "steamDbUrl": "https://steamdb.info/app/895400/",
-      "latestPatchTitle": "Major Update 1.14: BRDM-2M, RPG-7, New Holiday Event",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132934",
-      "latestPatchPublishedAt": "2026-12-15T10:23:06+00:00",
+      "latestPatchTitle": "Hotfix 1.14.1",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725327",
+      "latestPatchPublishedAt": "2026-12-16T16:31:14+00:00",
       "status": "ok"
     },
     {
@@ -207,9 +207,9 @@
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Dune: Awakening - Hotfix 1.6.0.2 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114187",
-      "latestPatchPublishedAt": "2026-12-10T11:44:30+00:00",
+      "latestPatchTitle": "Dune: Awakening - 1.6.05.0 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724605",
+      "latestPatchPublishedAt": "2026-12-16T13:22:18+00:00",
       "status": "ok"
     },
     {
@@ -252,18 +252,18 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Join Us for the Christmas Dev Stream",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134113",
-      "latestPatchPublishedAt": "2026-12-15T16:03:15+00:00",
+      "latestPatchTitle": "Jingle Shells Patch 0.5.3.0 Now Live - Changelog",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723999",
+      "latestPatchPublishedAt": "2026-12-16T10:18:52+00:00",
       "status": "ok"
     },
     {
       "game": "Hell Let Loose",
       "appId": 686810,
       "steamDbUrl": "https://steamdb.info/app/686810/",
-      "latestPatchTitle": "Update 22 | Full Changelog | Live Now",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137128814",
-      "latestPatchPublishedAt": "2026-12-14T11:00:55+00:00",
+      "latestPatchTitle": "Update 22 | Armor Changes Info",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725057",
+      "latestPatchPublishedAt": "2026-12-16T15:22:49+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Marathon Update 1.3.0.1",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134645",
-      "latestPatchPublishedAt": "2026-12-15T18:00:04+00:00",
+      "latestPatchTitle": "Marathon получила патч 1.3.0.1 - Bungie исправила вылеты, ошибки интерфейса и упростила одно из испытаний",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463723589",
+      "latestPatchPublishedAt": "2026-12-16T08:13:50+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "2027 PUBG Esports: New Competition, New Stories",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125385",
-      "latestPatchPublishedAt": "2026-12-13T08:08:14+00:00",
+      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
+      "latestPatchPublishedAt": "2026-12-16T07:00:10+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Server Maintenance",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134056",
-      "latestPatchPublishedAt": "2026-12-15T15:54:46+00:00",
+      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724735",
+      "latestPatchPublishedAt": "2026-12-16T13:59:54+00:00",
       "status": "ok"
     },
     {
@@ -405,9 +405,9 @@
       "game": "The Finals",
       "appId": 2073850,
       "steamDbUrl": "https://steamdb.info/app/2073850/",
-      "latestPatchTitle": "NVIDIA Reflex 2 released with THE FINALS as the first supported game",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/GamingOnLinux/1851729137114053",
-      "latestPatchPublishedAt": "2026-12-10T10:48:01+00:00",
+      "latestPatchTitle": "Hotfix 12.7.1",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723721",
+      "latestPatchPublishedAt": "2026-12-16T08:59:21+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Planned Technical Works on 16.12.2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137134794",
-      "latestPatchPublishedAt": "2026-12-15T18:23:56+00:00",
+      "latestPatchTitle": "Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724759",
+      "latestPatchPublishedAt": "2026-12-16T14:03:06+00:00",
       "status": "ok"
     }
   ]
