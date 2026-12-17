@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-17T10:16:02.568673+00:00",
+  "generatedAt": "2026-12-17T16:38:59.878107+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -45,18 +45,18 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Uncle Frost Returns to Crash the Festivities",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728589",
-      "latestPatchPublishedAt": "2026-12-17T10:00:07+00:00",
+      "latestPatchTitle": "Season 35 Picks Up the Pace",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728721",
+      "latestPatchPublishedAt": "2026-12-17T10:36:10+00:00",
       "status": "ok"
     },
     {
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "Anti-Cheat Enforcement Update - 12/16/2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725892",
-      "latestPatchPublishedAt": "2026-12-16T18:08:31+00:00",
+      "latestPatchTitle": "В Apex Legends за месяц заблокировали более 50 тысяч игроков - почти 12 тысяч получили вечный бан по железу",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
+      "latestPatchPublishedAt": "2026-12-17T12:56:19+00:00",
       "status": "ok"
     },
     {
@@ -180,9 +180,9 @@
       "game": "Dead by Daylight",
       "appId": 381210,
       "steamDbUrl": "https://steamdb.info/app/381210/",
-      "latestPatchTitle": "Steam Global Top Sellers for week of 8 Dec — 15 December 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1851729137133696",
-      "latestPatchPublishedAt": "2026-12-15T09:00:00+00:00",
+      "latestPatchTitle": "Live Balance Update | December 17, 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
+      "latestPatchPublishedAt": "2026-12-17T15:02:46+00:00",
       "status": "ok"
     },
     {
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "Delta Force | Season Aurora Streamer Rumble",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728198",
-      "latestPatchPublishedAt": "2026-12-17T08:01:00+00:00",
+      "latestPatchTitle": "Winter rewards keep coming! AZ3 - Supercritical opens for a limited time.",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728820",
+      "latestPatchPublishedAt": "2026-12-17T11:00:08+00:00",
       "status": "ok"
     },
     {
@@ -214,11 +214,11 @@
     },
     {
       "game": "EFT",
-      "appId": 1144300,
-      "steamDbUrl": "https://steamdb.info/app/1144300/",
-      "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
-      "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
+      "appId": 1145030,
+      "steamDbUrl": "https://steamdb.info/app/1145030/",
+      "latestPatchTitle": "ef - the latter tale. is now available in Chinese!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727654",
+      "latestPatchPublishedAt": "2026-12-17T04:49:28+00:00",
       "status": "ok"
     },
     {
@@ -270,9 +270,9 @@
       "game": "Hunt: Showdown",
       "appId": 594650,
       "steamDbUrl": "https://steamdb.info/app/594650/",
-      "latestPatchTitle": "2.10.1 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133194",
-      "latestPatchPublishedAt": "2026-12-15T11:43:45+00:00",
+      "latestPatchTitle": "2.10.1.1 hotfix",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729127",
+      "latestPatchPublishedAt": "2026-12-17T12:15:12+00:00",
       "status": "ok"
     },
     {
@@ -387,9 +387,9 @@
       "game": "Sea of Thieves",
       "appId": 1172620,
       "steamDbUrl": "https://steamdb.info/app/1172620/",
-      "latestPatchTitle": "Stride into the Spotlight in Sea of Thieves Season 22",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129014",
-      "latestPatchPublishedAt": "2026-12-14T12:20:07+00:00",
+      "latestPatchTitle": "Sea of Thieves Release Notes – Hotfix 3.10.0.1",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729453",
+      "latestPatchPublishedAt": "2026-12-17T13:23:48+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Vehicles, Decals and Decorations Await You in the New Year’s Action Movie Event!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724759",
-      "latestPatchPublishedAt": "2026-12-16T14:03:06+00:00",
+      "latestPatchTitle": "Update 2.63.0.15",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
+      "latestPatchPublishedAt": "2026-12-17T14:02:28+00:00",
       "status": "ok"
     }
   ]
