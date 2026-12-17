@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-17T16:38:59.878107+00:00",
+  "generatedAt": "2026-12-17T20:46:21.454942+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.0.94",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137118538",
-      "latestPatchPublishedAt": "2026-12-11T09:26:16+00:00",
+      "latestPatchTitle": "New Year Sale!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732664",
+      "latestPatchPublishedAt": "2026-12-17T18:19:33+00:00",
       "status": "ok"
     },
     {
@@ -117,9 +117,9 @@
       "game": "Beasts of Bermuda",
       "appId": 719890,
       "steamDbUrl": "https://steamdb.info/app/719890/",
-      "latestPatchTitle": "DevBlog #03 - What's to come & PTB Announcement",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114231",
-      "latestPatchPublishedAt": "2026-12-10T12:00:45+00:00",
+      "latestPatchTitle": "Slithering Chills!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730730",
+      "latestPatchPublishedAt": "2026-12-17T16:55:08+00:00",
       "status": "ok"
     },
     {
@@ -162,18 +162,18 @@
       "game": "Dark and Darker",
       "appId": 2016590,
       "steamDbUrl": "https://steamdb.info/app/2016590/",
-      "latestPatchTitle": "Early Access Hotfix #135",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728027",
-      "latestPatchPublishedAt": "2026-12-17T07:06:54+00:00",
+      "latestPatchTitle": "Winter Sale | 30% Off Legendary Status & EAS11 Seasonal Pack",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731719",
+      "latestPatchPublishedAt": "2026-12-17T18:01:42+00:00",
       "status": "ok"
     },
     {
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "DayZ Christmas 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137129218",
-      "latestPatchPublishedAt": "2026-12-14T13:23:17+00:00",
+      "latestPatchTitle": "Steam Winter Sale",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732351",
+      "latestPatchPublishedAt": "2026-12-17T18:05:56+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Серверы Escape from Tarkov заработали после почти 28 часов простоя",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1851729137131319",
-      "latestPatchPublishedAt": "2026-12-14T22:28:54+00:00",
+      "latestPatchTitle": "Christmas discounts!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732421",
+      "latestPatchPublishedAt": "2026-12-17T18:07:47+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Jingle Shells Patch 0.5.3.0 Now Live - Changelog",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723999",
-      "latestPatchPublishedAt": "2026-12-16T10:18:52+00:00",
+      "latestPatchTitle": "Celebrate the Holidays with 35% Off Gray Zone Warfare",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733015",
+      "latestPatchPublishedAt": "2026-12-17T19:00:57+00:00",
       "status": "ok"
     },
     {
@@ -315,9 +315,9 @@
       "game": "PIONER",
       "appId": 3275210,
       "steamDbUrl": "https://steamdb.info/app/3275210/",
-      "latestPatchTitle": "Early Access Roadmap - Vote until Dec 1",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110436200",
-      "latestPatchPublishedAt": "2026-11-21T17:02:27+00:00",
+      "latestPatchTitle": "Update v0.4.9 - Christmas, Downtown & Contracts Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731204",
+      "latestPatchPublishedAt": "2026-12-17T18:00:00+00:00",
       "status": "ok"
     },
     {
@@ -333,27 +333,27 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld 1.1 brings better base management and lets you recruit every Tower Boss as a companion: 'We've focused on adding things you've been asking us for'",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1851729137133102",
-      "latestPatchPublishedAt": "2026-12-15T11:10:41+00:00",
+      "latestPatchTitle": "Palworld Is 30% OFF in the Steam Winter Sale!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732475",
+      "latestPatchPublishedAt": "2026-12-17T18:09:14+00:00",
       "status": "ok"
     },
     {
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "Freeze For All Is Back",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133800",
-      "latestPatchPublishedAt": "2026-12-15T15:00:56+00:00",
+      "latestPatchTitle": "Save up to 90% this holiday season!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731347",
+      "latestPatchPublishedAt": "2026-12-17T18:00:48+00:00",
       "status": "ok"
     },
     {
       "game": "Rust",
       "appId": 252490,
       "steamDbUrl": "https://steamdb.info/app/252490/",
-      "latestPatchTitle": "For Rust's 13th birthday, the survival game gets a new subscription, a tech-tree shakeup, and tattoos",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PCGamesN/1851095567579575",
-      "latestPatchPublishedAt": "2026-12-04T17:33:07+00:00",
+      "latestPatchTitle": "ROAM ALONe - Rustmas 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732743",
+      "latestPatchPublishedAt": "2026-12-17T18:26:24+00:00",
       "status": "ok"
     },
     {
