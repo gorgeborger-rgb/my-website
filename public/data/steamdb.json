@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-18T09:59:40.614357+00:00",
+  "generatedAt": "2026-12-18T16:06:40.152168+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,18 +36,18 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "New Year Sale!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732664",
-      "latestPatchPublishedAt": "2026-12-17T18:19:33+00:00",
+      "latestPatchTitle": "Winter Protocol: What’s New in the Multiverse",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737570",
+      "latestPatchPublishedAt": "2026-12-18T15:03:16+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Season 35 Picks Up the Pace",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728721",
-      "latestPatchPublishedAt": "2026-12-17T10:36:10+00:00",
+      "latestPatchTitle": "33% Off the Frost Knight, Gold, and Learning Points",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736367",
+      "latestPatchPublishedAt": "2026-12-18T10:12:06+00:00",
       "status": "ok"
     },
     {
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 9th",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110395",
-      "latestPatchPublishedAt": "2026-12-09T13:35:02+00:00",
+      "latestPatchTitle": "Dev Log: Inside the S8 Closed Beta",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736868",
+      "latestPatchPublishedAt": "2026-12-18T12:17:07+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 9th",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137110395",
-      "latestPatchPublishedAt": "2026-12-09T13:35:02+00:00",
+      "latestPatchTitle": "Dev Log: Inside the S8 Closed Beta",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736868",
+      "latestPatchPublishedAt": "2026-12-18T12:17:07+00:00",
       "status": "ok"
     },
     {
@@ -144,9 +144,9 @@
       "game": "Conan Exiles",
       "appId": 440900,
       "steamDbUrl": "https://steamdb.info/app/440900/",
-      "latestPatchTitle": "Conan Exiles Enhanced Community Update - December 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567587605",
-      "latestPatchPublishedAt": "2026-12-07T14:33:40+00:00",
+      "latestPatchTitle": "The Funcom Steam Winter Sale is live! ☃️",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736518",
+      "latestPatchPublishedAt": "2026-12-18T10:49:04+00:00",
       "status": "ok"
     },
     {
@@ -171,9 +171,9 @@
       "game": "DayZ",
       "appId": 221100,
       "steamDbUrl": "https://steamdb.info/app/221100/",
-      "latestPatchTitle": "Steam Winter Sale",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732351",
-      "latestPatchPublishedAt": "2026-12-17T18:05:56+00:00",
+      "latestPatchTitle": "DayZ Badlands | Post-Release Dev Blog (Week 00) | The Music of Nasdara",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736644",
+      "latestPatchPublishedAt": "2026-12-18T11:20:30+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Christmas discounts!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732421",
-      "latestPatchPublishedAt": "2026-12-17T18:07:47+00:00",
+      "latestPatchTitle": "Escape from Tarkov & Broken Arrow bundle!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737064",
+      "latestPatchPublishedAt": "2026-12-18T13:06:13+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "War Thunder Steam Community Spotlight — 17th Edition!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736164",
-      "latestPatchPublishedAt": "2026-12-18T09:32:28+00:00",
+      "latestPatchTitle": "New Year’s Action Movie: HIMAG",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
+      "latestPatchPublishedAt": "2026-12-18T14:01:09+00:00",
       "status": "ok"
     }
   ]
