@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-18T16:06:40.152168+00:00",
+  "generatedAt": "2026-12-18T20:28:28.607058+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Winter Protocol: What’s New in the Multiverse",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737570",
-      "latestPatchPublishedAt": "2026-12-18T15:03:16+00:00",
+      "latestPatchTitle": "Coming Soon: Raid Replays",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738163",
+      "latestPatchPublishedAt": "2026-12-18T17:15:17+00:00",
       "status": "ok"
     },
     {
@@ -126,9 +126,9 @@
       "game": "Call of Duty",
       "appId": 1938090,
       "steamDbUrl": "https://steamdb.info/app/1938090/",
-      "latestPatchTitle": "Activision Winter Sale 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463734131",
-      "latestPatchPublishedAt": "2026-12-17T22:43:53+00:00",
+      "latestPatchTitle": "CALL OF DUTY®: MODERN WARFARE® 4 - Free Trial",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738098",
+      "latestPatchPublishedAt": "2026-12-18T17:00:36+00:00",
       "status": "ok"
     },
     {
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "Celebrate the Holidays with 35% Off Gray Zone Warfare",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463733015",
-      "latestPatchPublishedAt": "2026-12-17T19:00:57+00:00",
+      "latestPatchTitle": "What is Gray Zone Warfare in 2027? | Gameplay Trailer",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737947",
+      "latestPatchPublishedAt": "2026-12-18T16:28:53+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Epic Games удалила Palworld из своего магазина и отменила коллаборацию с Fortnite",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463736102",
-      "latestPatchPublishedAt": "2026-12-18T09:10:45+00:00",
+      "latestPatchTitle": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516",
+      "latestPatchPublishedAt": "2026-12-18T18:10:17+00:00",
       "status": "ok"
     },
     {
