@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-18T03:33:16.172474+00:00",
+  "generatedAt": "2026-12-18T09:59:40.614357+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "Palworld Is 30% OFF in the Steam Winter Sale!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463732475",
-      "latestPatchPublishedAt": "2026-12-17T18:09:14+00:00",
+      "latestPatchTitle": "Epic Games удалила Palworld из своего магазина и отменила коллаборацию с Fortnite",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463736102",
+      "latestPatchPublishedAt": "2026-12-18T09:10:45+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Update 2.63.0.15",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463729669",
-      "latestPatchPublishedAt": "2026-12-17T14:02:28+00:00",
+      "latestPatchTitle": "War Thunder Steam Community Spotlight — 17th Edition!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736164",
+      "latestPatchPublishedAt": "2026-12-18T09:32:28+00:00",
       "status": "ok"
     }
   ]
