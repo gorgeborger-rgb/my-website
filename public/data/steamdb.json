@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-19T02:44:00.753914+00:00",
+  "generatedAt": "2026-12-19T08:39:28.391850+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -414,9 +414,9 @@
       "game": "The Isle Evrima",
       "appId": 376210,
       "steamDbUrl": "https://steamdb.info/app/376210/",
-      "latestPatchTitle": "Patch 0.22.164 is now available!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852992396",
-      "latestPatchPublishedAt": "2026-11-28T06:46:18+00:00",
+      "latestPatchTitle": "Patch 0.22.198 now available!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740548",
+      "latestPatchPublishedAt": "2026-12-19T07:51:27+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "New Year’s Action Movie: HIMAG",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737288",
-      "latestPatchPublishedAt": "2026-12-18T14:01:09+00:00",
+      "latestPatchTitle": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
+      "latestPatchPublishedAt": "2026-12-19T07:00:24+00:00",
       "status": "ok"
     }
   ]
