@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-19T08:39:28.391850+00:00",
+  "generatedAt": "2026-12-19T14:37:34.671607+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,7 +18,7 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "Community Crunch 536: Silent Night? Not on the ARK.",
+      "latestPatchTitle": "Community Crunch 536: ’Tis the Season for Loot!",
       "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739961",
       "latestPatchPublishedAt": "2026-12-19T02:40:29+00:00",
       "status": "ok"
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List December 15th",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137133184",
-      "latestPatchPublishedAt": "2026-12-15T11:38:51+00:00",
+      "latestPatchTitle": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
+      "latestPatchPublishedAt": "2026-12-19T10:00:23+00:00",
       "status": "ok"
     },
     {
