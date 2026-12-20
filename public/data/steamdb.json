@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-20T04:47:31.575383+00:00",
+  "generatedAt": "2026-12-20T10:27:29.979072+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724735",
-      "latestPatchPublishedAt": "2026-12-16T13:59:54+00:00",
+      "latestPatchTitle": "Stay warm this winter!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463743719",
+      "latestPatchPublishedAt": "2026-12-20T08:59:48+00:00",
       "status": "ok"
     },
     {
