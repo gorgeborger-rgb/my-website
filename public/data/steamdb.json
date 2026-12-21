@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-21T07:49:47.374035+00:00",
+  "generatedAt": "2026-12-21T17:16:42.110350+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Coming Soon: Raid Replays",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463738163",
-      "latestPatchPublishedAt": "2026-12-18T17:15:17+00:00",
+      "latestPatchTitle": "Update 0.5.1.26",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747162",
+      "latestPatchPublishedAt": "2026-12-21T10:18:46+00:00",
       "status": "ok"
     },
     {
@@ -81,18 +81,18 @@
       "game": "Arma 3",
       "appId": 107410,
       "steamDbUrl": "https://steamdb.info/app/107410/",
-      "latestPatchTitle": "Community Radar #63",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567578572",
-      "latestPatchPublishedAt": "2026-12-04T15:15:11+00:00",
+      "latestPatchTitle": "Steam Winter Sale 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748276",
+      "latestPatchPublishedAt": "2026-12-21T16:00:16+00:00",
       "status": "ok"
     },
     {
       "game": "Arma Reforger",
       "appId": 1874880,
       "steamDbUrl": "https://steamdb.info/app/1874880/",
-      "latestPatchTitle": "1.9.0.47 Update",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137114379",
-      "latestPatchPublishedAt": "2026-12-10T12:55:18+00:00",
+      "latestPatchTitle": "Steam Winter Sale 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748282",
+      "latestPatchPublishedAt": "2026-12-21T16:00:18+00:00",
       "status": "ok"
     },
     {
@@ -198,18 +198,18 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "Winter rewards keep coming! AZ3 - Supercritical opens for a limited time.",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728820",
-      "latestPatchPublishedAt": "2026-12-17T11:00:08+00:00",
+      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746973",
+      "latestPatchPublishedAt": "2026-12-21T09:20:24+00:00",
       "status": "ok"
     },
     {
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Dune: Awakening - 1.6.05.0 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463724605",
-      "latestPatchPublishedAt": "2026-12-16T13:22:18+00:00",
+      "latestPatchTitle": "Announcing our next major feature: Companions",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748042",
+      "latestPatchPublishedAt": "2026-12-21T15:11:43+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Stay warm this winter!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463743719",
-      "latestPatchPublishedAt": "2026-12-20T08:59:48+00:00",
+      "latestPatchTitle": "Storytelling Contest 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747645",
+      "latestPatchPublishedAt": "2026-12-21T13:08:46+00:00",
       "status": "ok"
     },
     {
