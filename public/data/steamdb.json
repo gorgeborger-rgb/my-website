@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-21T01:35:42.106891+00:00",
+  "generatedAt": "2026-12-21T07:49:47.374035+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "CLAIM 8 CRATES TO OPEN UP TO 3 COSMETICS! | NARAKA FEST 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740843",
-      "latestPatchPublishedAt": "2026-12-19T10:00:23+00:00",
+      "latestPatchTitle": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
+      "latestPatchPublishedAt": "2026-12-21T03:01:18+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "'We messed something up,' Epic says, as it removes Palworld from its store just 3 days after launch and cancels a planned Fortnite crossover",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PC Gamer/1852363463738516",
-      "latestPatchPublishedAt": "2026-12-18T18:10:17+00:00",
+      "latestPatchTitle": "v1.1.1: Bug fixes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
+      "latestPatchPublishedAt": "2026-12-21T06:05:45+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Infantry in War Thunder: Testing Confrontation in the Fourth Phase!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463740432",
-      "latestPatchPublishedAt": "2026-12-19T07:00:24+00:00",
+      "latestPatchTitle": "В War Thunder переработают звуки пехотных боёв и настройки управления - противников станет проще услышать в зданиях",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746369",
+      "latestPatchPublishedAt": "2026-12-21T05:16:28+00:00",
       "status": "ok"
     }
   ]
