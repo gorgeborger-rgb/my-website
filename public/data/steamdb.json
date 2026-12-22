@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-22T11:28:19.052812+00:00",
+  "generatedAt": "2026-12-22T18:07:36.633308+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,7 +36,7 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.1.26",
+      "latestPatchTitle": "Update \"Convergence Eve\"",
       "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747162",
       "latestPatchPublishedAt": "2026-12-21T10:18:46+00:00",
       "status": "ok"
@@ -90,9 +90,9 @@
       "game": "Arma Reforger",
       "appId": 1874880,
       "steamDbUrl": "https://steamdb.info/app/1874880/",
-      "latestPatchTitle": "Steam Winter Sale 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748282",
-      "latestPatchPublishedAt": "2026-12-21T16:00:18+00:00",
+      "latestPatchTitle": "COMRAD #30",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463752141",
+      "latestPatchPublishedAt": "2026-12-22T16:47:40+00:00",
       "status": "ok"
     },
     {
@@ -180,9 +180,9 @@
       "game": "Dead by Daylight",
       "appId": 381210,
       "steamDbUrl": "https://steamdb.info/app/381210/",
-      "latestPatchTitle": "Live Balance Update | December 17, 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730017",
-      "latestPatchPublishedAt": "2026-12-17T15:02:46+00:00",
+      "latestPatchTitle": "Art Wishes You a Very Bloody Holiday!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751948",
+      "latestPatchPublishedAt": "2026-12-22T16:05:28+00:00",
       "status": "ok"
     },
     {
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "Good news! 20GB lighter and download the game to claim Devourer Treasure x10.",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746098",
-      "latestPatchPublishedAt": "2026-12-21T03:01:18+00:00",
+      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List December 20th",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
+      "latestPatchPublishedAt": "2026-12-22T12:08:30+00:00",
       "status": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "Ubisoft представила тизер коллаборации Rainbow Six Siege и DOOM",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463750399",
-      "latestPatchPublishedAt": "2026-12-22T05:38:27+00:00",
+      "latestPatchTitle": "Unleash the Doom Slayer with the Tachanka Elite Set",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751715",
+      "latestPatchPublishedAt": "2026-12-22T15:00:26+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Storytelling Contest 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747645",
-      "latestPatchPublishedAt": "2026-12-21T13:08:46+00:00",
+      "latestPatchTitle": "Server Maintenance",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751906",
+      "latestPatchPublishedAt": "2026-12-22T15:58:49+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "В War Thunder переработают звуки пехотных боёв и настройки управления - противников станет проще услышать в зданиях",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463746369",
-      "latestPatchPublishedAt": "2026-12-21T05:16:28+00:00",
+      "latestPatchTitle": "Update 2.63.0.32",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751693",
+      "latestPatchPublishedAt": "2026-12-22T14:57:32+00:00",
       "status": "ok"
     }
   ]
