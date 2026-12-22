@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-22T04:10:03.906566+00:00",
+  "generatedAt": "2026-12-22T11:28:19.052812+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -9,9 +9,9 @@
       "game": "ARC Raiders",
       "appId": 1808500,
       "steamDbUrl": "https://steamdb.info/app/1808500/",
-      "latestPatchTitle": "Store Update 2.10.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137132783",
-      "latestPatchPublishedAt": "2026-12-15T10:03:28+00:00",
+      "latestPatchTitle": "Store Update 2.11.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750811",
+      "latestPatchPublishedAt": "2026-12-22T10:01:32+00:00",
       "status": "ok"
     },
     {
@@ -162,9 +162,9 @@
       "game": "Dark and Darker",
       "appId": 2016590,
       "steamDbUrl": "https://steamdb.info/app/2016590/",
-      "latestPatchTitle": "Winter Sale | 30% Off Legendary Status & EAS11 Seasonal Pack",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731719",
-      "latestPatchPublishedAt": "2026-12-17T18:01:42+00:00",
+      "latestPatchTitle": "Twitch Drops: EA Season 11 Holiday Hunt",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750269",
+      "latestPatchPublishedAt": "2026-12-22T05:56:51+00:00",
       "status": "ok"
     },
     {
@@ -189,9 +189,9 @@
       "game": "Deadside",
       "appId": 895400,
       "steamDbUrl": "https://steamdb.info/app/895400/",
-      "latestPatchTitle": "Hotfix 1.14.2",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728416",
-      "latestPatchPublishedAt": "2026-12-17T09:06:18+00:00",
+      "latestPatchTitle": "Hotfix 1.14.3",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750633",
+      "latestPatchPublishedAt": "2026-12-22T09:02:06+00:00",
       "status": "ok"
     },
     {
@@ -342,9 +342,9 @@
       "game": "Rainbow Six Siege",
       "appId": 359550,
       "steamDbUrl": "https://steamdb.info/app/359550/",
-      "latestPatchTitle": "Save up to 90% this holiday season!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463731347",
-      "latestPatchPublishedAt": "2026-12-17T18:00:48+00:00",
+      "latestPatchTitle": "Ubisoft представила тизер коллаборации Rainbow Six Siege и DOOM",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463750399",
+      "latestPatchPublishedAt": "2026-12-22T05:38:27+00:00",
       "status": "ok"
     },
     {
