@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-21T23:37:39.078576+00:00",
+  "generatedAt": "2026-12-22T04:10:03.906566+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -207,9 +207,9 @@
       "game": "Dune Awakening",
       "appId": 1172710,
       "steamDbUrl": "https://steamdb.info/app/1172710/",
-      "latestPatchTitle": "Announcing our next major feature: Companions",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463748042",
-      "latestPatchPublishedAt": "2026-12-21T15:11:43+00:00",
+      "latestPatchTitle": "Разработчики Dune: Awakening анонсировали систему напарников с прокачкой классов и работой на базе",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749720",
+      "latestPatchPublishedAt": "2026-12-22T00:50:22+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Официально: Bungie анонсировала условно-бесплатную версию Marathon",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463728531",
-      "latestPatchPublishedAt": "2026-12-17T03:30:20+00:00",
+      "latestPatchTitle": "Руководитель Bungie заявил о рекордных оценках Marathon от игроков после выхода PvE-режима и намекнул на будущее Destiny",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749699",
+      "latestPatchPublishedAt": "2026-12-22T00:40:38+00:00",
       "status": "ok"
     },
     {
@@ -333,9 +333,9 @@
       "game": "Palworld",
       "appId": 1623730,
       "steamDbUrl": "https://steamdb.info/app/1623730/",
-      "latestPatchTitle": "v1.1.1: Bug fixes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746461",
-      "latestPatchPublishedAt": "2026-12-21T06:05:45+00:00",
+      "latestPatchTitle": "В Pocketpair признали, что фанатам Palworld уже мало обычных обновлений, и задумались о следующей крупной игре",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749721",
+      "latestPatchPublishedAt": "2026-12-22T00:45:09+00:00",
       "status": "ok"
     },
     {
