@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-23T09:50:06.904228+00:00",
+  "generatedAt": "2026-12-23T16:54:20.590825+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,18 +36,18 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update \"Convergence Eve\"",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463747162",
-      "latestPatchPublishedAt": "2026-12-21T10:18:46+00:00",
+      "latestPatchTitle": "Update 0.5.1.33",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754960",
+      "latestPatchPublishedAt": "2026-12-23T11:25:42+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "33% Off the Frost Knight, Gold, and Learning Points",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736367",
-      "latestPatchPublishedAt": "2026-12-18T10:12:06+00:00",
+      "latestPatchTitle": "Creator Spotlight: OcultoGK",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754638",
+      "latestPatchPublishedAt": "2026-12-23T10:00:24+00:00",
       "status": "ok"
     },
     {
@@ -162,9 +162,9 @@
       "game": "Dark and Darker",
       "appId": 2016590,
       "steamDbUrl": "https://steamdb.info/app/2016590/",
-      "latestPatchTitle": "Twitch Drops: EA Season 11 Holiday Hunt",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750269",
-      "latestPatchPublishedAt": "2026-12-22T05:56:51+00:00",
+      "latestPatchTitle": "Test Server Update #15",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755004",
+      "latestPatchPublishedAt": "2026-12-23T11:38:06+00:00",
       "status": "ok"
     },
     {
@@ -189,18 +189,18 @@
       "game": "Deadside",
       "appId": 895400,
       "steamDbUrl": "https://steamdb.info/app/895400/",
-      "latestPatchTitle": "Hotfix 1.14.4",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754268",
-      "latestPatchPublishedAt": "2026-12-23T07:57:14+00:00",
+      "latestPatchTitle": "Hotfix 1.14.5",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755828",
+      "latestPatchPublishedAt": "2026-12-23T15:09:40+00:00",
       "status": "ok"
     },
     {
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463746973",
-      "latestPatchPublishedAt": "2026-12-21T09:20:24+00:00",
+      "latestPatchTitle": "New Year's Fireworks Prep Underway, Ahsarah Essence Skin Draw Live!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755065",
+      "latestPatchPublishedAt": "2026-12-23T12:00:30+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Patch Notes [23.12.2026]",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754092",
-      "latestPatchPublishedAt": "2026-12-23T06:50:45+00:00",
+      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755464",
+      "latestPatchPublishedAt": "2026-12-23T13:58:14+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Update 2.63.0.32",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751693",
-      "latestPatchPublishedAt": "2026-12-22T14:57:32+00:00",
+      "latestPatchTitle": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755807",
+      "latestPatchPublishedAt": "2026-12-23T15:04:23+00:00",
       "status": "ok"
     }
   ]
