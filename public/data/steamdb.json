@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-23T03:06:34.100980+00:00",
+  "generatedAt": "2026-12-23T09:50:06.904228+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -27,9 +27,9 @@
       "game": "ARK Survival Evolved",
       "appId": 346110,
       "steamDbUrl": "https://steamdb.info/app/346110/",
-      "latestPatchTitle": "ARK: The Survival of the Fittest Playtest Begins on December 17",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463722476",
-      "latestPatchPublishedAt": "2026-12-15T23:52:23+00:00",
+      "latestPatchTitle": "ARK: Dragontopia and ARK Galaxy Wars available now!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137125215",
+      "latestPatchPublishedAt": "2026-12-13T06:33:25+00:00",
       "status": "ok"
     },
     {
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev Log: Inside the S8 Closed Beta",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736868",
-      "latestPatchPublishedAt": "2026-12-18T12:17:07+00:00",
+      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 23rd",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754195",
+      "latestPatchPublishedAt": "2026-12-23T07:26:38+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Dev Log: Inside the S8 Closed Beta",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463736868",
-      "latestPatchPublishedAt": "2026-12-18T12:17:07+00:00",
+      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 23rd",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754195",
+      "latestPatchPublishedAt": "2026-12-23T07:26:38+00:00",
       "status": "ok"
     },
     {
@@ -189,9 +189,9 @@
       "game": "Deadside",
       "appId": 895400,
       "steamDbUrl": "https://steamdb.info/app/895400/",
-      "latestPatchTitle": "Hotfix 1.14.3",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463750633",
-      "latestPatchPublishedAt": "2026-12-22T09:02:06+00:00",
+      "latestPatchTitle": "Hotfix 1.14.4",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754268",
+      "latestPatchPublishedAt": "2026-12-23T07:57:14+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/07~12/13)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463723369",
-      "latestPatchPublishedAt": "2026-12-16T07:00:10+00:00",
+      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754117",
+      "latestPatchPublishedAt": "2026-12-23T07:00:14+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Server Maintenance",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751906",
-      "latestPatchPublishedAt": "2026-12-22T15:58:49+00:00",
+      "latestPatchTitle": "Patch Notes [23.12.2026]",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754092",
+      "latestPatchPublishedAt": "2026-12-23T06:50:45+00:00",
       "status": "ok"
     },
     {
