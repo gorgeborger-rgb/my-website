@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-22T22:58:02.785224+00:00",
+  "generatedAt": "2026-12-23T03:06:34.100980+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -54,9 +54,9 @@
       "game": "Apex Legends",
       "appId": 1172470,
       "steamDbUrl": "https://steamdb.info/app/1172470/",
-      "latestPatchTitle": "В Apex Legends за месяц заблокировали более 50 тысяч игроков - почти 12 тысяч получили вечный бан по железу",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463729351",
-      "latestPatchPublishedAt": "2026-12-17T12:56:19+00:00",
+      "latestPatchTitle": "Apex Legends™ End of Year Sale",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463753330",
+      "latestPatchPublishedAt": "2026-12-23T00:24:59+00:00",
       "status": "ok"
     },
     {
