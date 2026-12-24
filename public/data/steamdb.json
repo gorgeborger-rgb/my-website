@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-24T01:58:07.601689+00:00",
+  "generatedAt": "2026-12-24T08:19:43.639486+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -117,9 +117,9 @@
       "game": "Beasts of Bermuda",
       "appId": 719890,
       "steamDbUrl": "https://steamdb.info/app/719890/",
-      "latestPatchTitle": "Slithering Chills!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463730730",
-      "latestPatchPublishedAt": "2026-12-17T16:55:08+00:00",
+      "latestPatchTitle": "Small Bug Fix and Balance Patch",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463757688",
+      "latestPatchPublishedAt": "2026-12-24T01:58:59+00:00",
       "status": "ok"
     },
     {
@@ -306,9 +306,9 @@
       "game": "Off The Grid",
       "appId": 3659280,
       "steamDbUrl": "https://steamdb.info/app/3659280/",
-      "latestPatchTitle": "Qilin Protocol",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1849827110429090",
-      "latestPatchPublishedAt": "2026-11-19T16:43:11+00:00",
+      "latestPatchTitle": "Killmas Is Live on Teardrop | December Update & Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758132",
+      "latestPatchPublishedAt": "2026-12-24T05:41:03+00:00",
       "status": "ok"
     },
     {
