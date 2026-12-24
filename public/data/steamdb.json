@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-24T08:19:43.639486+00:00",
+  "generatedAt": "2026-12-24T15:45:59.671493+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,18 +36,18 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.1.33",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754960",
-      "latestPatchPublishedAt": "2026-12-23T11:25:42+00:00",
+      "latestPatchTitle": "Update 0.5.1.37",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759229",
+      "latestPatchPublishedAt": "2026-12-24T12:06:30+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Creator Spotlight: OcultoGK",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754638",
-      "latestPatchPublishedAt": "2026-12-23T10:00:24+00:00",
+      "latestPatchTitle": "33% Off the Titan, Gold, and Learning Points",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758998",
+      "latestPatchPublishedAt": "2026-12-24T11:00:24+00:00",
       "status": "ok"
     },
     {
@@ -279,18 +279,18 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Руководитель Bungie заявил о рекордных оценках Marathon от игроков после выхода PvE-режима и намекнул на будущее Destiny",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463749699",
-      "latestPatchPublishedAt": "2026-12-22T00:40:38+00:00",
+      "latestPatchTitle": "Bungie: Отношение игроков к Marathon меняется в лучшую сторону",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463759279",
+      "latestPatchPublishedAt": "2026-12-23T22:28:00+00:00",
       "status": "ok"
     },
     {
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Marvel Rivals Version 20261217 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728175",
-      "latestPatchPublishedAt": "2026-12-17T07:53:34+00:00",
+      "latestPatchTitle": "Разработчики Marvel Rivals снова столкнулись с обвинениями в использовании ИИ",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463759239",
+      "latestPatchPublishedAt": "2026-12-24T12:03:25+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "X-Mas Tree x Twitch Drops",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755464",
-      "latestPatchPublishedAt": "2026-12-23T13:58:14+00:00",
+      "latestPatchTitle": "Report System Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759549",
+      "latestPatchPublishedAt": "2026-12-24T13:59:27+00:00",
       "status": "ok"
     },
     {
@@ -405,9 +405,9 @@
       "game": "The Finals",
       "appId": 2073850,
       "steamDbUrl": "https://steamdb.info/app/2073850/",
-      "latestPatchTitle": "Update 12.8.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463728594",
-      "latestPatchPublishedAt": "2026-12-17T10:01:13+00:00",
+      "latestPatchTitle": "Update 12.9.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758763",
+      "latestPatchPublishedAt": "2026-12-24T10:00:21+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "40 New User-Created Camouflages in the Spectre 35 Trophy!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755807",
-      "latestPatchPublishedAt": "2026-12-23T15:04:23+00:00",
+      "latestPatchTitle": "Happy Holidays, Merry Christmas and a Happy New Year!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759392",
+      "latestPatchPublishedAt": "2026-12-24T13:00:13+00:00",
       "status": "ok"
     }
   ]
