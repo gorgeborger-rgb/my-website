@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-25T00:59:27.688772+00:00",
+  "generatedAt": "2026-12-25T07:29:39.770368+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Bungie: Отношение игроков к Marathon меняется в лучшую сторону",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463759279",
-      "latestPatchPublishedAt": "2026-12-23T22:28:00+00:00",
+      "latestPatchTitle": "Forbes: Destiny вновь становится главной франшизой Bungie",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463761595",
+      "latestPatchPublishedAt": "2026-12-24T20:25:00+00:00",
       "status": "ok"
     },
     {
