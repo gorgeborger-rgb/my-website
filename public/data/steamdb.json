@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-24T20:53:29.468017+00:00",
+  "generatedAt": "2026-12-25T00:59:27.688772+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -18,9 +18,9 @@
       "game": "ARK Survival Ascended",
       "appId": 2399830,
       "steamDbUrl": "https://steamdb.info/app/2399830/",
-      "latestPatchTitle": "Community Crunch 536: ’Tis the Season for Loot!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463739961",
-      "latestPatchPublishedAt": "2026-12-19T02:40:29+00:00",
+      "latestPatchTitle": "Season's Greetings and Happy Holidays 2026!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463760829",
+      "latestPatchPublishedAt": "2026-12-24T21:16:16+00:00",
       "status": "ok"
     },
     {
