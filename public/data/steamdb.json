@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-25T07:29:39.770368+00:00",
+  "generatedAt": "2026-12-25T15:01:42.719476+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.1.37",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759229",
-      "latestPatchPublishedAt": "2026-12-24T12:06:30+00:00",
+      "latestPatchTitle": "New Gameplay Trailer!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762627",
+      "latestPatchPublishedAt": "2026-12-25T13:02:14+00:00",
       "status": "ok"
     },
     {
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 23rd",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754195",
-      "latestPatchPublishedAt": "2026-12-23T07:26:38+00:00",
+      "latestPatchTitle": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762588",
+      "latestPatchPublishedAt": "2026-12-25T12:47:07+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Arena Breakout: Infinite Bans Notice - December 23rd",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754195",
-      "latestPatchPublishedAt": "2026-12-23T07:26:38+00:00",
+      "latestPatchTitle": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762588",
+      "latestPatchPublishedAt": "2026-12-25T12:47:07+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Report System Update",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759549",
-      "latestPatchPublishedAt": "2026-12-24T13:59:27+00:00",
+      "latestPatchTitle": "Time for winter finds",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463761995",
+      "latestPatchPublishedAt": "2026-12-25T08:56:36+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Happy Holidays, Merry Christmas and a Happy New Year!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463759392",
-      "latestPatchPublishedAt": "2026-12-24T13:00:13+00:00",
+      "latestPatchTitle": "Update 2.63.0.47",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762609",
+      "latestPatchPublishedAt": "2026-12-25T12:55:36+00:00",
       "status": "ok"
     }
   ]
