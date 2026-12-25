@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-25T15:01:42.719476+00:00",
+  "generatedAt": "2026-12-25T20:30:00.422120+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov & Broken Arrow bundle!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737064",
-      "latestPatchPublishedAt": "2026-12-18T13:06:13+00:00",
+      "latestPatchTitle": "TarkovTV on December 26!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463763178",
+      "latestPatchPublishedAt": "2026-12-25T17:01:51+00:00",
       "status": "ok"
     },
     {
