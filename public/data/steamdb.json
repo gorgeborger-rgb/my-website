@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-26T06:24:36.131482+00:00",
+  "generatedAt": "2026-12-26T13:32:35.698124+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Update 2.63.0.47",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762609",
-      "latestPatchPublishedAt": "2026-12-25T12:55:36+00:00",
+      "latestPatchTitle": "Screenshot Competition – From the Frontlines!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463764738",
+      "latestPatchPublishedAt": "2026-12-26T06:40:26+00:00",
       "status": "ok"
     }
   ]
