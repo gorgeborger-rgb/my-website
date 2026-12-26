@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-26T18:19:35.174969+00:00",
+  "generatedAt": "2026-12-26T22:03:37.160267+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov peaks at 50k players",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463765887",
-      "latestPatchPublishedAt": "2026-12-26T17:15:05+00:00",
+      "latestPatchTitle": "Winter Twitch Drops Campaign!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463766144",
+      "latestPatchPublishedAt": "2026-12-26T18:51:00+00:00",
       "status": "ok"
     },
     {
