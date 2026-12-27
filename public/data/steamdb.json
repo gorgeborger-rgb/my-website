@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-27T07:30:01.977921+00:00",
+  "generatedAt": "2026-12-27T14:44:44.462520+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Winter Twitch Drops Campaign!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463766144",
-      "latestPatchPublishedAt": "2026-12-26T18:51:00+00:00",
+      "latestPatchTitle": "Escape from Tarkov побила рекорд в Steam после старта второго сезона - 52 тысячи игроков одновременно",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463767980",
+      "latestPatchPublishedAt": "2026-12-27T11:39:20+00:00",
       "status": "ok"
     },
     {
