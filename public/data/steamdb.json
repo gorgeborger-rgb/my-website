@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-28T02:34:00.100752+00:00",
+  "generatedAt": "2026-12-28T10:17:34.092181+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "New Year's Fireworks Prep Underway, Ahsarah Essence Skin Draw Live!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463755065",
-      "latestPatchPublishedAt": "2026-12-23T12:00:30+00:00",
+      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463770804",
+      "latestPatchPublishedAt": "2026-12-28T09:24:15+00:00",
       "status": "ok"
     },
     {
