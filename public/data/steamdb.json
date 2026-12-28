@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-28T10:17:34.092181+00:00",
+  "generatedAt": "2026-12-28T20:52:54.905650+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "New Gameplay Trailer!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762627",
-      "latestPatchPublishedAt": "2026-12-25T13:02:14+00:00",
+      "latestPatchTitle": "Update 0.5.1.44",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772093",
+      "latestPatchPublishedAt": "2026-12-28T17:21:34+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov побила рекорд в Steam после старта второго сезона - 52 тысячи игроков одновременно",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463767980",
-      "latestPatchPublishedAt": "2026-12-27T11:39:20+00:00",
+      "latestPatchTitle": "Escape from Tarkov обновила рекорд онлайна в Steam после выхода второго сезона - более 61 тыс",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771741",
+      "latestPatchPublishedAt": "2026-12-28T15:13:06+00:00",
       "status": "ok"
     },
     {
@@ -279,9 +279,9 @@
       "game": "Marathon",
       "appId": 3065800,
       "steamDbUrl": "https://steamdb.info/app/3065800/",
-      "latestPatchTitle": "Forbes: Destiny вновь становится главной франшизой Bungie",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/Gamemag.ru/1852363463761595",
-      "latestPatchPublishedAt": "2026-12-24T20:25:00+00:00",
+      "latestPatchTitle": "\"Они ненавидят деньги?\" - новый скин в Marathon вызвал шквал насмешек среди игроков",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463772214",
+      "latestPatchPublishedAt": "2026-12-28T17:55:01+00:00",
       "status": "ok"
     },
     {
