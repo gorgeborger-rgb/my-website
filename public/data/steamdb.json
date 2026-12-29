@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-29T11:26:04.878812+00:00",
+  "generatedAt": "2026-12-29T18:58:55.555086+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,9 +36,9 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.1.44",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463772093",
-      "latestPatchPublishedAt": "2026-12-28T17:21:34+00:00",
+      "latestPatchTitle": "Update 0.5.1.46",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774553",
+      "latestPatchPublishedAt": "2026-12-29T12:35:01+00:00",
       "status": "ok"
     },
     {
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Escape from Tarkov обновила рекорд онлайна в Steam после выхода второго сезона - более 61 тыс",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463771741",
-      "latestPatchPublishedAt": "2026-12-28T15:13:06+00:00",
+      "latestPatchTitle": "Steam Global Top Sellers for week of 22 Dec — 29 December 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
+      "latestPatchPublishedAt": "2026-12-29T09:00:00+00:00",
       "status": "ok"
     },
     {
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Banned Players List December 20th",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463751162",
-      "latestPatchPublishedAt": "2026-12-22T12:08:30+00:00",
+      "latestPatchTitle": "NARAKA: BLADEPOINT Update – December 30th, 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
+      "latestPatchPublishedAt": "2026-12-29T15:36:30+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Time for winter finds",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463761995",
-      "latestPatchPublishedAt": "2026-12-25T08:56:36+00:00",
+      "latestPatchTitle": "Holiday break",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774793",
+      "latestPatchPublishedAt": "2026-12-29T14:06:51+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Screenshot Competition – From the Frontlines!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463764738",
-      "latestPatchPublishedAt": "2026-12-26T06:40:26+00:00",
+      "latestPatchTitle": "Update 2.63.0.50",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775142",
+      "latestPatchPublishedAt": "2026-12-29T15:52:29+00:00",
       "status": "ok"
     }
   ]
