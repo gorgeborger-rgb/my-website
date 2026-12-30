@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-30T14:40:42.387467+00:00",
+  "generatedAt": "2026-12-30T20:55:01.505968+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -36,18 +36,18 @@
       "game": "Active Matter",
       "appId": 2887580,
       "steamDbUrl": "https://steamdb.info/app/2887580/",
-      "latestPatchTitle": "Update 0.5.1.46",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774553",
-      "latestPatchPublishedAt": "2026-12-29T12:35:01+00:00",
+      "latestPatchTitle": "2026 In Active Matter By The Numbers",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778406",
+      "latestPatchPublishedAt": "2026-12-30T15:03:50+00:00",
       "status": "ok"
     },
     {
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "10% Off Learning Points",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777585",
-      "latestPatchPublishedAt": "2026-12-30T10:15:27+00:00",
+      "latestPatchTitle": "Albion Online Named Best Indie MMO of 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778596",
+      "latestPatchPublishedAt": "2026-12-30T16:00:57+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "The race is coming to an end!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777857",
-      "latestPatchPublishedAt": "2026-12-30T11:59:51+00:00",
+      "latestPatchTitle": "New Year’s Break",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778361",
+      "latestPatchPublishedAt": "2026-12-30T14:50:10+00:00",
       "status": "ok"
     },
     {
