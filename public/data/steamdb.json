@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-30T06:36:52.307316+00:00",
+  "generatedAt": "2026-12-30T14:40:42.387467+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -45,9 +45,9 @@
       "game": "Albion Online",
       "appId": 761890,
       "steamDbUrl": "https://steamdb.info/app/761890/",
-      "latestPatchTitle": "Last Call for Yuletide Rewards",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774223",
-      "latestPatchPublishedAt": "2026-12-29T10:00:26+00:00",
+      "latestPatchTitle": "10% Off Learning Points",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777585",
+      "latestPatchPublishedAt": "2026-12-30T10:15:27+00:00",
       "status": "ok"
     },
     {
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "G.T.I. Security | Notice of penalties for violations",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463770804",
-      "latestPatchPublishedAt": "2026-12-28T09:24:15+00:00",
+      "latestPatchTitle": "New Year Update | Midnight Fireworks and the Return of Red MandelBricks",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042",
+      "latestPatchPublishedAt": "2026-12-30T13:00:48+00:00",
       "status": "ok"
     },
     {
@@ -214,11 +214,11 @@
     },
     {
       "game": "EFT",
-      "appId": 1144300,
-      "steamDbUrl": "https://steamdb.info/app/1144300/",
-      "latestPatchTitle": "Bokuten – Why I Became an Angel is 60% OFF for One Week!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1823191198612039",
-      "latestPatchPublishedAt": "2026-02-02T18:11:22+00:00",
+      "appId": 1145030,
+      "steamDbUrl": "https://steamdb.info/app/1145030/",
+      "latestPatchTitle": "ef - the latter tale. is now available in Chinese!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463727654",
+      "latestPatchPublishedAt": "2026-12-17T04:49:28+00:00",
       "status": "ok"
     },
     {
@@ -288,9 +288,9 @@
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Разработчики Marvel Rivals снова столкнулись с обвинениями в использовании ИИ",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463759239",
-      "latestPatchPublishedAt": "2026-12-24T12:03:25+00:00",
+      "latestPatchTitle": "Без лишней скромности: Marvel Rivals возвращает откровенный образ Джин Грей из комиксов 1980 года",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463777094",
+      "latestPatchPublishedAt": "2026-12-30T07:08:45+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/14~12/20)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463754117",
-      "latestPatchPublishedAt": "2026-12-23T07:00:14+00:00",
+      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/21~12/27)",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777057",
+      "latestPatchPublishedAt": "2026-12-30T07:00:30+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "Holiday break",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463774793",
-      "latestPatchPublishedAt": "2026-12-29T14:06:51+00:00",
+      "latestPatchTitle": "The race is coming to an end!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777857",
+      "latestPatchPublishedAt": "2026-12-30T11:59:51+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Update 2.63.0.50",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775142",
-      "latestPatchPublishedAt": "2026-12-29T15:52:29+00:00",
+      "latestPatchTitle": "Get a Festive Loading Screen!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777776",
+      "latestPatchPublishedAt": "2026-12-30T11:24:41+00:00",
       "status": "ok"
     }
   ]
