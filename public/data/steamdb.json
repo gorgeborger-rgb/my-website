@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-30T00:11:55.011401+00:00",
+  "generatedAt": "2026-12-30T06:36:52.307316+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -297,9 +297,9 @@
       "game": "Naraka",
       "appId": 1203220,
       "steamDbUrl": "https://steamdb.info/app/1203220/",
-      "latestPatchTitle": "NARAKA: BLADEPOINT Update – December 30th, 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463775100",
-      "latestPatchPublishedAt": "2026-12-29T15:36:30+00:00",
+      "latestPatchTitle": "ALPENGLOW SEASON IS LIVE NOW! CHECK WHAT’S NEW THIS TIME",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463776708",
+      "latestPatchPublishedAt": "2026-12-30T03:12:31+00:00",
       "status": "ok"
     },
     {
