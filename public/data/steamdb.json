@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-31T08:17:46.181947+00:00",
+  "generatedAt": "2026-12-31T16:30:00.179974+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -63,18 +63,18 @@
       "game": "Arena Breakout",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762588",
-      "latestPatchPublishedAt": "2026-12-25T12:47:07+00:00",
+      "latestPatchTitle": "Season 8: Undercurrent — Our Biggest Update Yet!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781198",
+      "latestPatchPublishedAt": "2026-12-31T08:59:56+00:00",
       "status": "ok"
     },
     {
       "game": "Arena Breakout Infinite",
       "appId": 2073620,
       "steamDbUrl": "https://steamdb.info/app/2073620/",
-      "latestPatchTitle": "Christmas gift for all! Season 8: Undercurrent Launches January 5!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463762588",
-      "latestPatchPublishedAt": "2026-12-25T12:47:07+00:00",
+      "latestPatchTitle": "Season 8: Undercurrent — Our Biggest Update Yet!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781198",
+      "latestPatchPublishedAt": "2026-12-31T08:59:56+00:00",
       "status": "ok"
     },
     {
@@ -261,9 +261,9 @@
       "game": "Hell Let Loose",
       "appId": 686810,
       "steamDbUrl": "https://steamdb.info/app/686810/",
-      "latestPatchTitle": "Update 22 | Armor Changes Info",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463725057",
-      "latestPatchPublishedAt": "2026-12-16T15:22:49+00:00",
+      "latestPatchTitle": "Server Provider Update",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463782268",
+      "latestPatchPublishedAt": "2026-12-31T14:57:16+00:00",
       "status": "ok"
     },
     {
@@ -288,9 +288,9 @@
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Marvel Rivals Version 20261231 Patch Notes",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780838",
-      "latestPatchPublishedAt": "2026-12-31T06:09:00+00:00",
+      "latestPatchTitle": "Скин \"Черная королева\" для Феникс в Marvel Rivals вызвал негодование из-за расистского подтекста и унижения героини",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463781796",
+      "latestPatchPublishedAt": "2026-12-31T12:17:13+00:00",
       "status": "ok"
     },
     {
@@ -378,9 +378,9 @@
       "game": "STALCRAFT",
       "appId": 1818450,
       "steamDbUrl": "https://steamdb.info/app/1818450/",
-      "latestPatchTitle": "New Year’s Break",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778361",
-      "latestPatchPublishedAt": "2026-12-30T14:50:10+00:00",
+      "latestPatchTitle": "The presents are already under the X-Mas tree!",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463782351",
+      "latestPatchPublishedAt": "2026-12-31T15:11:27+00:00",
       "status": "ok"
     },
     {
@@ -405,9 +405,9 @@
       "game": "The Finals",
       "appId": 2073850,
       "steamDbUrl": "https://steamdb.info/app/2073850/",
-      "latestPatchTitle": "Update 12.9.0",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463758763",
-      "latestPatchPublishedAt": "2026-12-24T10:00:21+00:00",
+      "latestPatchTitle": "Update 12.10.0",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781416",
+      "latestPatchPublishedAt": "2026-12-31T10:00:52+00:00",
       "status": "ok"
     },
     {
@@ -432,9 +432,9 @@
       "game": "WarThunder",
       "appId": 236390,
       "steamDbUrl": "https://steamdb.info/app/236390/",
-      "latestPatchTitle": "Get a Festive Loading Screen!",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777776",
-      "latestPatchPublishedAt": "2026-12-30T11:24:41+00:00",
+      "latestPatchTitle": "Update 2.63.0.54",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463781857",
+      "latestPatchPublishedAt": "2026-12-31T12:47:57+00:00",
       "status": "ok"
     }
   ]
