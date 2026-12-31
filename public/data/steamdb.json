@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2026-12-31T01:27:11.147246+00:00",
+  "generatedAt": "2026-12-31T08:17:46.181947+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -198,9 +198,9 @@
       "game": "Delta Force",
       "appId": 2507950,
       "steamDbUrl": "https://steamdb.info/app/2507950/",
-      "latestPatchTitle": "New Year Update | Midnight Fireworks and the Return of Red MandelBricks",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463778042",
-      "latestPatchPublishedAt": "2026-12-30T13:00:48+00:00",
+      "latestPatchTitle": "Don't Miss the New Year's Fireworks at Zero Dam",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780507",
+      "latestPatchPublishedAt": "2026-12-31T03:30:32+00:00",
       "status": "ok"
     },
     {
@@ -288,9 +288,9 @@
       "game": "Marvel Rivals",
       "appId": 2767030,
       "steamDbUrl": "https://steamdb.info/app/2767030/",
-      "latestPatchTitle": "Без лишней скромности: Marvel Rivals возвращает откровенный образ Джин Грей из комиксов 1980 года",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463777094",
-      "latestPatchPublishedAt": "2026-12-30T07:08:45+00:00",
+      "latestPatchTitle": "Marvel Rivals Version 20261231 Patch Notes",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780838",
+      "latestPatchPublishedAt": "2026-12-31T06:09:00+00:00",
       "status": "ok"
     },
     {
@@ -324,9 +324,9 @@
       "game": "PUBG",
       "appId": 578080,
       "steamDbUrl": "https://steamdb.info/app/578080/",
-      "latestPatchTitle": "PUBG: BATTLEGROUNDS Weekly Bans Notice (12/21~12/27)",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463777057",
-      "latestPatchPublishedAt": "2026-12-30T07:00:30+00:00",
+      "latestPatchTitle": "Curtain Call 2026",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463780826",
+      "latestPatchPublishedAt": "2026-12-31T06:00:39+00:00",
       "status": "ok"
     },
     {
