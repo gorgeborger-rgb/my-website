@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2027-01-01T02:39:44.408539+00:00",
+  "generatedAt": "2027-01-01T10:12:34.308966+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -252,9 +252,9 @@
       "game": "Gray Zone Warfare",
       "appId": 2479810,
       "steamDbUrl": "https://steamdb.info/app/2479810/",
-      "latestPatchTitle": "What is Gray Zone Warfare in 2027? | Gameplay Trailer",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463737947",
-      "latestPatchPublishedAt": "2026-12-18T16:28:53+00:00",
+      "latestPatchTitle": "Database Fix Now Live - Changelog",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1852363463784590",
+      "latestPatchPublishedAt": "2027-01-01T09:17:07+00:00",
       "status": "ok"
     },
     {
