@@ -1,7 +1,7 @@
 {
   "success": true,
   "source": "steam-news-api+steamdb-links",
-  "generatedAt": "2027-01-01T18:16:01.908004+00:00",
+  "generatedAt": "2027-01-01T23:45:53.357645+00:00",
   "totalGames": 48,
   "mappedGames": 48,
   "games": [
@@ -225,9 +225,9 @@
       "game": "Escape From Tarkov",
       "appId": 3932890,
       "steamDbUrl": "https://steamdb.info/app/3932890/",
-      "latestPatchTitle": "Steam Global Top Sellers for week of 22 Dec — 29 December 2026",
-      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/SteamDB/1852363463774883",
-      "latestPatchPublishedAt": "2026-12-29T09:00:00+00:00",
+      "latestPatchTitle": "Авторы Escape from Tarkov добились закрытия проекта Single Player Tarkov после нового судебного уведомления",
+      "latestPatchUrl": "https://steamstore-a.akamaihd.net/news/externalpost/PlayGround.ru - официальная группа/1852363463786410",
+      "latestPatchPublishedAt": "2027-01-01T22:31:49+00:00",
       "status": "ok"
     },
     {
